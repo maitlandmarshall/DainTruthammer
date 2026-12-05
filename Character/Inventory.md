@@ -29,6 +29,7 @@ There is no confirmed stock of a priced spell component in Dain's inventory.
 - [Observed] Dain and Brother Taleesh could not identify the red flowers by the mansion. Collection is unreported. [Session](../Adventures/2026-12-05.md#red-flowers-by-the-mansion)
 
 ## Currency
+- [Character-only] [Reported on 2026-12-05] Dain has **1,850 gp worth of gemstones to roll**. Individual values, types, counts and source are [To verify]. [Session](../Adventures/2026-12-05.md#dains-unrolled-gemstones)
 - [Party treasure discovery] **Precious gems worth 5,000 gp in total** found in the creature-trail cave. Collection, carrier and distribution remain unreported; no personal share is assigned. [Gem find](./Party%20Loot.md#precious-gems---creature-trail-cave---2026-10-03)
 - [Party] [To verify] The [current party shares tracker](./Party%20Loot.md#coin-pot-and-shares), imported 2026-09-12, lists `Dane` with an allocation of `143 gp`, `92.5 ep`, `262.375 sp` and displayed `155.5555556 cp`. `Dane = Dain` is [Inferred]; actual distribution is unconfirmed. These values do not overwrite the personal purse below.
 - Standing gold practice: [Character-only] [Confirmed by user on 2026-07-11] Dain treats all personal gold as committed to future kindness or goodwill rather than savings. When gnomes are available, part is given as `Glittergold's Share`; generosity is not limited to gnomes. He may carry gold temporarily until he finds an appropriate recipient.
