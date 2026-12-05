@@ -16,6 +16,8 @@ The party's assigned sky transport from [Ola Dung Lot](./Ola%20Dung%20Lot.md) in
 
 ## Status
 
+- [Party] [Confirmed on 2026-12-05] **Taleesh holds out his hand to Dain aboard the blimp.** Kagrenac wants the party to return to the tower, and Dain has considered leaving to continue investigating the village. Dain's decision and the ship's onward route are [To verify]. [Taleesh's invitation](../../Adventures/2026-12-05.md#taleesh-holds-out-his-hand)
+
 - [Party] [Confirmed on 2026-12-05] **Ollyander returns to the ship with an overflowing pile of wet red flowers.** Dain is aboard and asks Ollyander to cut and discard the flowers still in the fields. The exact amount and what happens to the flowers aboard are [To verify]. [Flowers aboard](../../Adventures/2026-12-05.md#wet-red-flowers-aboard)
 
 - [Party] [Confirmed on 2026-12-05] **Dain runs back to the ship and the party starts moving.** He tells the others about carriage tracks he saw. Course, altitude, pilot, who is aboard and whether they follow the tracks are [To verify]. [Departure](../../Adventures/2026-12-05.md#the-shrines-reply-and-the-carriage-tracks)

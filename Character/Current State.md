@@ -2,6 +2,7 @@
 
 ## Active Session - 2026-12-05
 
+- [Party] **Brother Taleesh holds out his hand aboard the blimp.** Kagrenac wants to return to the tower, and Dain almost leaves to continue investigating the village. Taleesh asks Dain to come with them and trust him. Dain's reply and the party's next route are [To verify]. [Taleesh's invitation](../Adventures/2026-12-05.md#taleesh-holds-out-his-hand)
 - [Party] **Ollyander returns to the ship with an overflowing pile of wet red flowers.** Dain asks them to cut down and discard the flowers still in the fields. Any further cutting or disposal is [To verify]. [Flowers aboard](../Adventures/2026-12-05.md#wet-red-flowers-aboard)
 - [Party] **Dain is back at the ship.** The party starts moving, and he tells them about carriage tracks he saw. The ship's course and whether the party follows the tracks are [To verify]. [Carriage tracks](../Adventures/2026-12-05.md#the-shrines-reply-and-the-carriage-tracks)
 - [Character-only] Dain asks Nephthys what to do before going back into the grave. She replies, **“it was merely business”**, and the reply spooks him. Its meaning and any other witnesses are [To verify]. [Shrine reply](../Adventures/2026-12-05.md#the-shrines-reply-and-the-carriage-tracks)

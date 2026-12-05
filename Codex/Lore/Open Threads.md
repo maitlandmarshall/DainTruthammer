@@ -6,6 +6,7 @@
 
 ## Burning Riverside Village
 
+- [Active] **The party's next destination.** [Party] Kagrenac wants to resume the main quest by returning to the tower. Dain nearly splits off to investigate the village, and Taleesh holds out his hand and asks Dain to come with them. Dain's decision, the party's next route and the tower's identity remain open. [Taleesh's invitation](../../Adventures/2026-12-05.md#taleesh-holds-out-his-hand)
 - [Open] **Carriage tracks.** [Party] Dain tells the party about tracks he saw as the ship starts moving. Check where they lead and how fresh they are. Their maker and whether the party follows them remain open. [Carriage tracks](../../Adventures/2026-12-05.md#the-shrines-reply-and-the-carriage-tracks)
 - [Open] **Village concealment.** [Character-only] Dain sees that the settlement occupies a clearing amid dense forest. He wonders whether forest cover or invisibility could have hidden the village. Whether anything concealed it, and any link to the manor's illusion magic, are open. [Circuit](../../Adventures/2026-12-05.md#around-the-village-walls)
 - [Active] **Dain's 13-week pledge.** Dain promises 25% of his missionary work to Nephthys and 75% to Garl Glittergold. He offers one spell slot as security for the same 13 weeks. Taleesh offers dancing boots with goji berries. The boots' identity, slot level, terms and acceptance remain open. [Offerings](../../Adventures/2026-12-05.md#offerings-at-the-shrine)
