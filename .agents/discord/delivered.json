@@ -414,5 +414,10 @@
     "fingerprint": "d256dcd5c7a1dcdb56c29e2b9388a3c4b197c4f7360728609f799c5b4310ae5a",
     "status": "confirmed",
     "message_id": "1578632341348421763"
+  },
+  "2026-12-05-010-dain-pledges-at-nephthys-shrine": {
+    "fingerprint": "1aba621f24d9ffb162fe6853ba5bbf94ca9d2703e42cf5566413cde791fca4ee",
+    "status": "confirmed",
+    "message_id": "1578647551110807632"
   }
 }
