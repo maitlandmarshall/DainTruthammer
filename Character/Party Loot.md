@@ -8,7 +8,7 @@
 
 ## Items at Ollyander's Feet - 2026-12-05
 
-The items below are shown at Ollyander's feet. Their source, ownership and any allocation are [To verify], including whether they came from the earlier bag recovered at the well. [Session and screenshot](../Adventures/2026-12-05.md#table-evidence)
+The items below were shown at Ollyander's feet. Their source is [To verify], including whether they came from the earlier bag recovered at the well. [Session and screenshot](../Adventures/2026-12-05.md#table-evidence)
 
 | Entry | Listed items |
 | --- | --- |
@@ -20,7 +20,10 @@ The items below are shown at Ollyander's feet. Their source, ownership and any a
 | Common magic items | Clockwork Amulet, Book of Instant Copying, Unbreakable Arrow, Rope Caster and Ersatz Eye |
 | Other magic items | A 2nd-level spell scroll, Dramus's Dancing Shoes and Masks of the Sacred Beasts (Lion) |
 
-- [Derived] The coinage, gems and art objects total **751 gp** at the listed values.
+- [Derived] The coinage, gems and art objects in the original list total **751 gp** at the listed values.
+- [Confirmed] Dain takes the **pair of engraved bone dice (25 gp)**. [Inventory](./Inventory.md#adventuring-gear)
+- [Confirmed] Ollyander has and wears the **Lion mask from Masks of the Sacred Beasts**. Attunement is [To verify]. [Session](../Adventures/2026-12-05.md#dice-and-lion-mask)
+- [To verify] Ownership and allocation of the remaining items.
 - The scroll listing shows **Darkvision** as the generated spell. The cropped link opens a list of 2nd-level spells. Tom's final choice is [To verify]. [Loot generator source](https://github.com/5etools-mirror-3/5etools-src/blob/main/js/lootgen/lootgen-magicitem.js#L14-L45)
 
 ## Recovered From the Village Well

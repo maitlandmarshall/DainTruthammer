@@ -53,6 +53,7 @@ There is no confirmed stock of a priced spell component in Dain's inventory.
 - Ink x1
 
 ## Adventuring Gear
+- **Engraved bone dice**, one pair worth **25 gp**. Dain takes them from the pile at Ollyander's feet on 2026-12-05. [Session](../Adventures/2026-12-05.md#dice-and-lion-mask)
 - Ball bearings: one confirmed taken from Dain's bag and [deployed as the cave alarm](../Codex/Items/Cave%20Alarm%20Ball%20Bearing.md) on 2026-09-12; remaining bag quantity unknown. The placed bearing is not consumed.
 - Backpack x1
 - Lamp x1

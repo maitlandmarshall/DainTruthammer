@@ -6,7 +6,7 @@
 
 ## Burning Riverside Village
 
-- [Open] **Items at Ollyander's feet.** Confirm what the historical record covers, the spell on the scroll and who receives the listed items. Their link to the bag at the well is [To verify]. [Party Loot](../../Character/Party%20Loot.md#items-at-ollyanders-feet---2026-12-05)
+- [Open] **Items at Ollyander's feet.** Confirm what the historical record covers, the spell on the scroll, Ollyander's attunement to the Lion mask and who receives the remaining items. Their link to the bag at the well is [To verify]. [Party Loot](../../Character/Party%20Loot.md#items-at-ollyanders-feet---2026-12-05)
 - [Open] **Red flowers beside the mansion.** Dain and Brother Taleesh tried to identify the flowers growing in the fields. Neither could. Their identity, value and use as ingredients are open. [Session](../../Adventures/2026-12-05.md#red-flowers-by-the-mansion)
 - [Open] **Mansion illusion.** Kagrenac saw illusion magic through a window of the mansion. Its source, extent and purpose are open. [Mansion and well discoveries](../../Adventures/Undated%20-%20Burning%20Riverside%20Village.md#mansion-and-well-discoveries)
 - [Open] **Snake-like dead inside the well.** Every body seen in the mass of corpses was warped and snake-like. Their identities, causes of death and warping, and any connection to the four figures or the mansion are open. [Village entry](../Places/Unnamed%20Riverside%20Village.md)

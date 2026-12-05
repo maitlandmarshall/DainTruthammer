@@ -23,6 +23,8 @@ Lachlan Pratt's new small hobbit-like player character, shell-shocked and knife-
 
 - [Confirmed latest position on 2026-09-12] Ollyander is at the far end of the guano cave fighting one swarm of bats. Ollyander is confirmed to have fallen from the cave roof. Fall height, cause, damage and resulting conditions remain unrecorded.
 
+- [Party] [Confirmed on 2026-12-05] Ollyander has and wears the **Lion mask from Masks of the Sacred Beasts**. Attunement is [To verify]. [Session](../../Adventures/2026-12-05.md#dice-and-lion-mask)
+
 ## What Dain Knows
 - [Party] Ollyander first appears as a small hobbit-like humanoid.
 - [Party] Ollyander has pale skin, straight fawn-brown hair, a pointy nose, and a shell-shocked look.
