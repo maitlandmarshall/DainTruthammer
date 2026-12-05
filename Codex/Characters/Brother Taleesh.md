@@ -12,6 +12,8 @@ Jackson's lizardfolk monk, a desert survivor called the Keeper of the Dunes, car
 
 ## Status
 
+- [Party] [Confirmed on 2026-12-05] Brother Taleesh pulls Dain out of the well and moves him away from the ghost lizard. Taleesh then critically fails his Horrifying Visage save and **ages 40 years**. His age before the effect, any ongoing frightened condition and any reversal are [To verify]. [Rescue at the well](../../Adventures/2026-12-05.md#taleesh-pulls-dain-clear)
+
 - [Latest incoming attacks, 2026-10-10] **The snake creature facing Taleesh makes two attacks at him; both miss.** Contextually indexed to the [yuan-ti](./Yuan-ti%20in%20the%20Main%20Tent%20-%202026-10-10.md) from the preceding main-tent encounter. Attack types/weapons and rolls are unreported; no ki/astral arms, reaction/Dodge/counterattack, damage, displacement or Wet ending is supplied. [Session](../../Adventures/2026-10-10.md).
 
 - [Preceding confirmed reveal, 2026-10-10] **Taleesh goes around to the main tent Dain blasted through, lifts its canvas and comes face to face with the [yuan-ti](./Yuan-ti%20in%20the%20Main%20Tent%20-%202026-10-10.md).** Its identity/subtype/camp role, dialogue and response remain unreported. No attack, roll, ki/astral arms, personal HP/resource change, Wet ending or communication to the others is supplied. [Camp](../Places/Organised%20Goblin%20Camp%20-%202026-10-10.md#taleesh-reveals-the-yuan-ti-at-the-main-tent---2026-10-10); [session](../../Adventures/2026-10-10.md).
@@ -190,7 +192,7 @@ Knowledge boundary: player-provided backstory for Brother Taleesh; not establish
 - He is ruined, but not broken. He endures.
 
 ## Description
-- Age: 28.
+- Age on sheet: 28. [Derived] The 40-year increase would put him at 68 if the sheet age was current. [Rescue at the well](../../Adventures/2026-12-05.md#taleesh-pulls-dain-clear)
 - Height: 6'3".
 - Weight: 165 lb.
 - Eyes: Yellow.
