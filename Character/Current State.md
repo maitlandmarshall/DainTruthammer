@@ -2,6 +2,7 @@
 
 ## Active Session - 2026-12-05
 
+- **Two ghosts attack Dain outside the well. Both miss.** Attack rolls and the exact number of ghosts are [To verify]. [Latest exchange](../Adventures/2026-12-05.md#two-ghosts-miss-dain)
 - **Dain is outside the village well opening.** Brother Taleesh pulls him clear and moves him away from the ghost lizard. Dain passes the Horrifying Visage save. Taleesh critically fails and ages **40 years**. Dain's exact position, current HP, spell slots and initiative are [To verify]. [Rescue at the well](../Adventures/2026-12-05.md#taleesh-pulls-dain-clear)
 - [Character-only] Dain considers retreat. The party's next move is open. [Rescue at the well](../Adventures/2026-12-05.md#taleesh-pulls-dain-clear)
 - Earlier, Dain entered the well after Ollyander reported snake-people corpses below. The ghosts return as he enters and combat begins immediately. Brother Taleesh is the only party member who avoids surprise. [Well encounter](../Adventures/2026-12-05.md#dain-enters-the-well)
@@ -295,7 +296,7 @@
 
 ## Combat Snapshot
 
-- Encounter: Dain is outside the village well and has passed his Horrifying Visage save. Initiative, whose turn it is and current concentration are [To verify]. [Rescue at the well](../Adventures/2026-12-05.md#taleesh-pulls-dain-clear)
+- Encounter: Dain is outside the village well. He passes Horrifying Visage and two ghosts miss him. Initiative, whose turn it is and current concentration are [To verify]. [Latest exchange](../Adventures/2026-12-05.md#two-ghosts-miss-dain)
 - Last recorded concentration: **[Expeditious Retreat](../Codex/Powers/Expeditious%20Retreat.md)** during the earlier goblin camp fight on 2026-10-10. Dain explicitly ended Suggestion on the smarter captive at that time. [Session](../Adventures/2026-10-10.md)
 
 - Dagger: `+5`, `1d4+2` piercing

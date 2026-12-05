@@ -6,7 +6,7 @@
 
 ## Burning Riverside Village
 
-- [Active] **Ghost combat at the well.** Taleesh pulls Dain out of the opening and moves him away from a ghost. Dain passes the Horrifying Visage save. Taleesh critically fails and ages 40 years. Initiative, the ghost count and the party's next move are open. [Rescue at the well](../../Adventures/2026-12-05.md#taleesh-pulls-dain-clear)
+- [Active] **Ghost combat at the well.** Taleesh pulls Dain out. Dain passes the Horrifying Visage save and Taleesh ages 40 years. Two ghosts then attack Dain and miss. Initiative, the total number of ghosts and the party's next move are open. [Latest exchange](../../Adventures/2026-12-05.md#two-ghosts-miss-dain)
 - [Active] **Taleesh's magical aging.** The standard 2014 Ghost rules allow *Greater Restoration* to reverse the aging within **24 in-game hours**. A normal casting consumes diamond dust worth at least **100 gp**. Tom's ruling, any available caster and supplies, and elapsed time are [To verify]. [Ghost rules](https://www.dndbeyond.com/sources/dnd/basic-rules-2014/monster-stat-blocks-g#Ghost) · [Spell rules](https://www.dndbeyond.com/spells/2129-greater-restoration)
 - [Open] **Funeral rite on the well.** A table report attributes the ghosts' return to Kagrenac's funeral rite through the town god. The deity's identity and how the rite worked are [To verify]. [Funeral rite](../../Adventures/2026-12-05.md#funeral-rite-at-the-well)
 - [Open] **Items at Ollyander's feet.** Confirm what the historical record covers, the spell on the scroll, Ollyander's attunement to the Lion mask and who receives the remaining items. Their link to the bag at the well is [To verify]. [Party Loot](../../Character/Party%20Loot.md#items-at-ollyanders-feet---2026-12-05)
