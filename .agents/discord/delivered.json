@@ -409,5 +409,10 @@
     "fingerprint": "6fbafc92b01f4fac6ded254c58c63679eadbfdfa3f77dca204864a2522a516de",
     "status": "confirmed",
     "message_id": "1578629241824870431"
+  },
+  "2026-12-05-009-lost-historical-book": {
+    "fingerprint": "d256dcd5c7a1dcdb56c29e2b9388a3c4b197c4f7360728609f799c5b4310ae5a",
+    "status": "confirmed",
+    "message_id": "1578632341348421763"
   }
 }
