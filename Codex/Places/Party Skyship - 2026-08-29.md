@@ -12,11 +12,13 @@ Earlier scene illustration (predates the tracker clarification of armament and t
 
 ## One-Line Summary
 
-The party's assigned sky transport from [Ola Dung Lot](./Ola%20Dung%20Lot.md) in the [Samryn Torsten](../Lore/Samryn%20Torsten.md) area is a metal, hot-air-balloon-like airship with a forward ballista, folding wings, a helm and stocked hold. The party returns to it after Dain's visit to the shrine of Nephthys.
+The party's assigned sky transport from [Ola Dung Lot](./Ola%20Dung%20Lot.md) in the [Samryn Torsten](../Lore/Samryn%20Torsten.md) area is a metal, hot-air-balloon-like airship with a forward ballista, folding wings, a helm and stocked hold. The party starts moving after Dain returns from his second visit to the shrine of Nephthys.
 
 ## Status
 
-- [Party] [Confirmed on 2026-12-05] **Dain and the party return to the balloon.** Boarding, the balloon's location and altitude, its pilot and any onward flight are [To verify]. [Return](../../Adventures/2026-12-05.md#back-at-the-balloon)
+- [Party] [Confirmed on 2026-12-05] **Dain runs back to the ship and the party starts moving.** He tells the others about carriage tracks he saw. Course, altitude, pilot, who is aboard and whether they follow the tracks are [To verify]. [Departure](../../Adventures/2026-12-05.md#the-shrines-reply-and-the-carriage-tracks)
+
+- [Party] [Earlier on 2026-12-05] **Dain and the party return to the balloon** after his first visit to the shrine. [Return](../../Adventures/2026-12-05.md#back-at-the-balloon)
 
 - [Earlier goblin camp position, 2026-10-10] **[Kagrenac](../Characters/The%20Astral%20Elf.md) brings the blimp into the centre of the [goblin camp](./Organised%20Goblin%20Camp%20-%202026-10-10.md), adjacent to the fire, and lowers it 25 feet to an altitude of 75 feet.** The preceding approach has reached the centre. Exact bearing/gap, speed, thrust provider, piloting cost and named passenger positions remain unreported. No landing, damage, attack, guano handling/release or ship-stock change is supplied. [Session](../../Adventures/2026-10-10.md).
 

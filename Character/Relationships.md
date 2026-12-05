@@ -6,7 +6,8 @@
 ## Divine
 - [Garl Glittergold](../Codex/Lore/Garl%20Glittergold.md)
 - Current standing: [Confirmed] chosen on 2026-04-18 as Dain's deity
-- Shrine pledge, 2026-12-05: Dain apologises at the shrine of Nephthys and pledges **25% of his missionary work to Nephthys** and the **remaining 75% to Garl Glittergold** for the next **13 in-game weeks**. He offers **one spell slot** as security for the same period. The terms and any divine reply are [To verify]. [Pledge](../Adventures/2026-12-05.md#dains-pledge-at-the-shrine) · [Offerings](../Adventures/2026-12-05.md#offerings-at-the-shrine)
+- Shrine pledge, 2026-12-05: Dain apologises at the shrine of Nephthys and pledges **25% of his missionary work to Nephthys** and the **remaining 75% to Garl Glittergold** for the next **13 in-game weeks**. He offers **one spell slot** as security for the same period. The terms and acceptance of the pledge are [To verify]. [Pledge](../Adventures/2026-12-05.md#dains-pledge-at-the-shrine) · [Offerings](../Adventures/2026-12-05.md#offerings-at-the-shrine)
+- [Character-only] On his return to the shrine on 2026-12-05, Dain asks Nephthys what to do before going back into the grave. She says **“it was merely business”**. Dain is spooked and runs back to the ship. What she meant is [To verify]. [Shrine reply](../Adventures/2026-12-05.md#the-shrines-reply-and-the-carriage-tracks)
 - Dain's known belief: [Character-only] cleverness, benevolent trickery, delight, and protective misdirection can all serve good ends
 - Dain's standing practice: [Character-only] [Confirmed by user on 2026-07-11] all personal gold should be spent through kindness or goodwill rather than hoarded. When gnomes are present, Dain seeks them out for `Glittergold's Share`, a portion given directly in Garl's honor and without controlling what interesting good they make of it.
 - Cost: [DM-private] [Character-only] [Confirmed] Dain is considered an outcast from Truthammer mountain because of this faith.
