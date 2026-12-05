@@ -12,11 +12,13 @@ Earlier scene illustration (predates the tracker clarification of armament and t
 
 ## One-Line Summary
 
-The party's assigned sky transport from [Ola Dung Lot](./Ola%20Dung%20Lot.md), in the [Samryn Torsten](../Lore/Samryn%20Torsten.md) area: a metal, hot-air-balloon-like airship with a forward ballista, folding wings, a helm and stocked hold. Kagrenac now pilots it at the goblin-camp centre beside the fire, 75 feet in the air after lowering it 25 feet.
+The party's assigned sky transport from [Ola Dung Lot](./Ola%20Dung%20Lot.md) in the [Samryn Torsten](../Lore/Samryn%20Torsten.md) area is a metal, hot-air-balloon-like airship with a forward ballista, folding wings, a helm and stocked hold. The party returns to it after Dain's visit to the shrine of Nephthys.
 
 ## Status
 
-- [Latest confirmed location and height, 2026-10-10] **[Kagrenac](../Characters/The%20Astral%20Elf.md) brings the blimp into the centre of the [goblin camp](./Organised%20Goblin%20Camp%20-%202026-10-10.md), adjacent to the fire, and lowers it 25 feet. It is now 75 feet in the air.** The preceding approach has reached the centre. Exact bearing/gap, speed, thrust provider, piloting cost and named passenger positions remain unreported. No landing, damage, attack, guano handling/release or ship-stock change is supplied. [Session](../../Adventures/2026-10-10.md).
+- [Party] [Confirmed on 2026-12-05] **Dain and the party return to the balloon.** Boarding, the balloon's location and altitude, its pilot and any onward flight are [To verify]. [Return](../../Adventures/2026-12-05.md#back-at-the-balloon)
+
+- [Earlier goblin camp position, 2026-10-10] **[Kagrenac](../Characters/The%20Astral%20Elf.md) brings the blimp into the centre of the [goblin camp](./Organised%20Goblin%20Camp%20-%202026-10-10.md), adjacent to the fire, and lowers it 25 feet to an altitude of 75 feet.** The preceding approach has reached the centre. Exact bearing/gap, speed, thrust provider, piloting cost and named passenger positions remain unreported. No landing, damage, attack, guano handling/release or ship-stock change is supplied. [Session](../../Adventures/2026-10-10.md).
 
 - [Preceding confirmed pilot and approach, 2026-10-10] **[Kagrenac](../Characters/The%20Astral%20Elf.md) drives the blimp toward the middle of the [goblin camp](./Organised%20Goblin%20Camp%20-%202026-10-10.md), commanding [his owl](../Characters/Kagrenacs%20Owl.md) to flank.** Kagrenac is now confirmed piloting. Centre arrival, route/altitude/speed, thrust provider, named other passengers and owl response remain unreported. No guano handling/release, attack, cargo return or ship-stock/resource change is supplied. Earlier no-pilot/no-flight snapshots describe their preceding beats. [Session](../../Adventures/2026-10-10.md).
 
