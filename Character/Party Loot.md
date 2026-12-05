@@ -18,12 +18,13 @@ The items below were shown at Ollyander's feet. Their source is [To verify], inc
 | Two art objects at 25 gp each | A pair of engraved bone dice and a silver ewer | Dain keeps the dice. The ewer is lost. |
 | Mundane item | An important book containing an extensive historical record | Lost. Title and subject [To verify]. |
 | Common magic items | Clockwork Amulet, Book of Instant Copying, Unbreakable Arrow, Rope Caster and Ersatz Eye | Lost |
-| Other magic items | A 2nd-level spell scroll, Dramus's Dancing Shoes and Masks of the Sacred Beasts (Lion) | Ollyander keeps the Lion mask. The scroll and shoes are lost. |
+| Other magic items | A 2nd-level spell scroll, Dramus's Dancing Shoes and Masks of the Sacred Beasts (Lion) | Ollyander keeps the Lion mask. The scroll is lost. The shoes were reported lost and may match the later shrine offering. |
 
 - [Derived] The coinage, gems and art objects in the original list total **751 gp** at the listed values.
 - [Confirmed] Dain takes the **pair of engraved bone dice (25 gp)**. [Inventory](./Inventory.md#adventuring-gear)
 - [Confirmed] Ollyander has and wears the **Lion mask from Masks of the Sacred Beasts**. Attunement is [To verify]. [Session](../Adventures/2026-12-05.md#dice-and-lion-mask)
-- [Table report] Everything left on the ground is lost. The lost coinage, gems and silver ewer total **726 gp** at the listed values. Circumstances, whereabouts and recovery are [To verify]. [Loss report](../Adventures/2026-12-05.md#the-lost-historical-book)
+- [Earlier table report] Everything left on the ground was reported lost. The lost coinage, gems and silver ewer total **726 gp** at the listed values. Circumstances, whereabouts and recovery are [To verify]. [Loss report](../Adventures/2026-12-05.md#the-lost-historical-book)
+- [To verify] Taleesh later offers the **dancing boots with goji berries**. They may be Dramus's Dancing Shoes. The earlier loss report and the latest offering leave the match and the footwear's route to the shrine open. [Offerings](../Adventures/2026-12-05.md#offerings-at-the-shrine)
 - The lost scroll's listing shows **Darkvision** as the generated spell. The cropped link opens a list of 2nd-level spells. Tom's final choice was unreported. [Loot generator source](https://github.com/5etools-mirror-3/5etools-src/blob/main/js/lootgen/lootgen-magicitem.js#L14-L45)
 
 ## Recovered From the Village Well

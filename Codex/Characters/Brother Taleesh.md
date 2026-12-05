@@ -12,6 +12,8 @@ Jackson's lizardfolk monk, a desert survivor called the Keeper of the Dunes, car
 
 ## Status
 
+- [Confirmed on 2026-12-05] Brother Taleesh is beside Dain at the shrine of Nephthys and offers the dancing boots with goji berries. The exact pair and any response are [To verify]. [Offerings](../../Adventures/2026-12-05.md#offerings-at-the-shrine)
+
 - [Party] [Confirmed on 2026-12-05] Brother Taleesh pulls Dain out of the well and moves him away from the ghost lizard. Taleesh then critically fails his Horrifying Visage save and **ages 40 years**. His age before the effect, any ongoing frightened condition and any reversal are [To verify]. [Rescue at the well](../../Adventures/2026-12-05.md#taleesh-pulls-dain-clear)
 
 - [Latest incoming attacks, 2026-10-10] **The snake creature facing Taleesh makes two attacks at him; both miss.** Contextually indexed to the [yuan-ti](./Yuan-ti%20in%20the%20Main%20Tent%20-%202026-10-10.md) from the preceding main-tent encounter. Attack types/weapons and rolls are unreported; no ki/astral arms, reaction/Dodge/counterattack, damage, displacement or Wet ending is supplied. [Session](../../Adventures/2026-10-10.md).

@@ -2,8 +2,9 @@
 
 ## Active Session - 2026-12-05
 
+- **Brother Taleesh is beside Dain at the shrine.** He offers the dancing boots with goji berries. Dain offers **one spell slot for 13 weeks** as security for his promise. The slot's level, effect on availability and any divine response are [To verify]. [Offerings](../Adventures/2026-12-05.md#offerings-at-the-shrine)
 - **Dain is at the riverside shrine of Nephthys.** He apologises and pledges **25% of his missionary work to Nephthys** and **75% to Garl Glittergold** for **13 weeks**. Any response is [To verify]. [Pledge](../Adventures/2026-12-05.md#dains-pledge-at-the-shrine)
-- [Table report] **The important historical book and the rest of the ground loot are lost.** Dain keeps the engraved bone dice, and Ollyander keeps the Lion mask. [Loss report](../Adventures/2026-12-05.md#the-lost-historical-book)
+- [Earlier table report] The important historical book and the loot left on the ground were reported lost. Dain keeps the engraved bone dice, and Ollyander keeps the Lion mask. The dancing boots in Taleesh's offering may be the shoes from that pile. [Loss report](../Adventures/2026-12-05.md#the-lost-historical-book) · [Loot ledger](./Party%20Loot.md#items-at-ollyanders-feet---2026-12-05)
 - **Dain disengages and runs from the well after casting Expeditious Retreat.** He resists four possession attempts, and one ghost returns down the well opening. Dain's route and the encounter's outcome are [To verify]. [Retreat](../Adventures/2026-12-05.md#dain-retreats-from-the-well)
 - [Party] Christina starts running away from the fight toward the haunted mansion. Her arrival is [To verify]. [Session](../Adventures/2026-12-05.md#christina-runs-toward-the-mansion)
 - **Two ghosts attack Dain outside the well. Both miss.** Attack rolls and the exact number of ghosts are [To verify]. [Earlier attacks](../Adventures/2026-12-05.md#two-ghosts-miss-dain)
@@ -267,6 +268,8 @@
 - Other noted skills: Athletics +2, Deception +2, Insight +1, Medicine +4, Perception +1, Survival +1
 
 ## Resources
+
+- [Offered] **One spell slot** as security for the **13-week pledge** to Nephthys. Acceptance, slot level and any effect on availability or recovery are [To verify]. [Offerings](../Adventures/2026-12-05.md#offerings-at-the-shrine)
 
 - Latest reported cast, 2026-12-05: Dain casts **[Expeditious Retreat](../Codex/Powers/Expeditious%20Retreat.md)** at the well. Standard casting starts concentration for up to 10 minutes. Casting source, slot level, remaining spell slots and elapsed duration are [To verify]. [Retreat](../Adventures/2026-12-05.md#dain-retreats-from-the-well)
 
