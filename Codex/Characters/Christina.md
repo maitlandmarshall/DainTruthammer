@@ -15,6 +15,7 @@ The companion [Stu](./Stu.md) originally arrived with, now reported firing an ar
 - Appearance, ancestry and class: Unreported.
 
 ## Confirmed Facts
+- [Party] [2026-12-05] Christina starts running toward the haunted mansion during the ghost fight at the well. Her route, distance and arrival are [To verify]. [Session](../../Adventures/2026-12-05.md#christina-runs-toward-the-mansion)
 - [Broader encounter] [Confirmed latest shot, 2026-10-10] Christina fires an arrow with **17** reported; the hit snake **bursts, rips apart and is pierced to the ground**. Maitland clarifies it is **the one remaining beside Stu**. [Derived] Together with two prior deaths, all three local snakes are down. The three airborne pursuers remain unresolved. [Snakes](./Flying%20Snakes%20-%202026-10-10.md); [session](../../Adventures/2026-10-10.md).
 - [To verify mechanics] Raw-versus-modified 17, damage amount, weapon, ammunition stock, special arrow properties, shooting position and resources are unreported. No critical, class, character-name mapping or explosive arrow is inferred.
 - [Confirmed user clarification, 2026-10-10] Christina is who Stu originally arrived with. The date, place and circumstances of that arrival are unreported.
