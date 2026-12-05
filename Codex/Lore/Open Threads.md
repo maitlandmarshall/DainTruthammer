@@ -1,5 +1,13 @@
 # Open Threads
 
+## Burning Riverside Village
+
+- [Open] The party followed the river south to an unnamed village with about half of it on fire. Confirm the village's name, the fire's cause and current state, and what happened to the villagers. [Missed-session catch-up](../../Adventures/Undated%20-%20Burning%20Riverside%20Village.md)
+- [Resolved as reported] Some party members were possessed by ghosts and are okay again. Which members were affected, how the possession ended, and what became of the ghosts are [To verify].
+- [To verify] Dain's whereabouts and in-world knowledge. Carry forward the [kill orders](#kill-orders-and-unfamiliar-portraits), [rescue mission](#recover-the-cults-captives) and [northern forest reminder](#visit-the-northern-dark-forest) as separate leads.
+
+## Earlier Camp Leads - 2026-10-10
+
 - [Latest camp discovery and Dain question] **[Kagrenac's owl](../Characters/Kagrenacs%20Owl.md) finds [an organised goblin camp](../Places/Organised%20Goblin%20Camp%20-%202026-10-10.md). At the balloon, the party wakes both [captives](../Characters/Goblin%20Intruders%20-%202026-10-10.md), and Dain asks in rhyme, “why are you organised, little goblins”.** Their reply, camp details and prisoner affiliation remain unreported. [Follow-up](#organised-goblin-camp-and-dains-question).
 
 - [Latest snake proximity and arrow attempt] **[Stu](../Characters/Stu.md) runs back toward the two [captives](../Characters/Goblin%20Intruders%20-%202026-10-10.md) and the [snakes](../Characters/Flying%20Snakes%20-%202026-10-10.md), now near the goblins; Tina then fires another arrow at the snakes.** Arrival, shot roll/target/result, captive response and Tina's character-name mapping/link to Christina remain open. The preceding 17 is a separate shot; no new snake death is established. [Follow-up](#four-flying-snakes-and-the-cliffs).

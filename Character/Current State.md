@@ -1,5 +1,10 @@
 # Current State
 
+## Latest Party Report
+
+- [Table-side] In the [missed-session catch-up](../Adventures/Undated%20-%20Burning%20Riverside%20Village.md), the party follows the river south to a village with about half of it on fire. Some party members were possessed by ghosts and are reported okay again.
+- [To verify] Dain's in-world presence, whereabouts, knowledge and current condition during this leg. The 10 October snapshot below is the last dated record of his personal state.
+
 ## Source
 - [Confirmed] Baseline imported from [Dicfuc_164465751.pdf](../Dicfuc_164465751.pdf) on 2026-04-18.
 - [Confirmed] Maitland supplied [Dain's D&D Beyond sheet](https://www.dndbeyond.com/characters/164465751) on 2026-10-03; character ID `164465751` matches the baseline PDF filename.
