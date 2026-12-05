@@ -384,5 +384,10 @@
     "fingerprint": "9db27a3b42d441fa0f4d106a40e42f605be922a8f6aa6d3aeb8225ee1da5f77d",
     "status": "confirmed",
     "message_id": "1578603965103349921"
+  },
+  "2026-12-05-004-well-inquiry-verdict": {
+    "fingerprint": "b32cd47cb82f341cac8f135de246af92084110a8dc31783c0efd59e353770ae6",
+    "status": "confirmed",
+    "message_id": "1578605432983789691"
   }
 }
