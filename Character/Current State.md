@@ -2,7 +2,9 @@
 
 ## Active Session - 2026-12-05
 
-- **Dain and his companions are out of the manor house.** Ollyander hears “run away” in their head halfway through the search and relays it to Dain. The warning spooks Dain and Brother Taleesh. The warning's source and their destination after leaving are [To verify]. [Manor warning](../Adventures/2026-12-05.md#a-warning-in-the-manor)
+- **Dain circles outside the village walls.** He sees flames in the village and observes that it occupies a clearing in dense forest. The fire's cause and his exact position after the circuit are [To verify]. [Circuit](../Adventures/2026-12-05.md#around-the-village-walls)
+- [Character-only] Dain suspects the fire is recent and wonders whether forest cover or invisibility once hid the village. [Circuit](../Adventures/2026-12-05.md#around-the-village-walls)
+- Earlier, Dain and his companions leave the manor house. Ollyander hears “run away” in their head halfway through the search and relays it to Dain. The warning spooks Dain and Brother Taleesh. The warning's source and the other party members' positions after leaving are [To verify]. [Manor warning](../Adventures/2026-12-05.md#a-warning-in-the-manor)
 - Earlier, Dain and the party return to the balloon. Boarding, who rejoined them there and the route to the manor are [To verify]. [Return](../Adventures/2026-12-05.md#back-at-the-balloon)
 - Dain gives Brother Taleesh a **50 gp moonstone** from the gemstone pool. [Gift](../Adventures/2026-12-05.md#a-moonstone-for-taleesh) · [Inventory](./Inventory.md#currency)
 - At the shrine, Brother Taleesh offers the dancing boots with goji berries beside Dain. Dain offers **one spell slot for 13 weeks** as security for his promise. The slot's level, effect on availability and any divine response are [To verify]. [Offerings](../Adventures/2026-12-05.md#offerings-at-the-shrine)

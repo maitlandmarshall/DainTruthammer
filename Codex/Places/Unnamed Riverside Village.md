@@ -4,10 +4,11 @@
 
 ## One-Line Summary
 
-Village the party reached by following the river south. About half of it was on fire on arrival. Its name, the fire's cause and the villagers' fate are [To verify].
+Village in a clearing amid dense forest, reached by following the river south. About half of it was on fire on arrival. Its name, the fire's cause and the villagers' fate are [To verify].
 
 ## Known Features
 
+- **Walls and forest clearing.** Dain circles outside the walls and sees flames in the village. Tree clearing appears confined to the settlement within dense forest. [Character-only] Dain suspects a recent fire and wonders whether forest cover or magic once hid the village. [Circuit](../../Adventures/2026-12-05.md#around-the-village-walls)
 - **Shrine of Nephthys.** Tom reports an offering to the deity and rats running into the village and out of sight. The rats were later defeated. What made them appear remains open. A handwritten shrine label is beside the river on the table map. [Recap and map](../../Adventures/Undated%20-%20Burning%20Riverside%20Village.md#table-map)
 - **Dain's shrine pledge.** Dain goes to the shrine and apologises, saying he did not realise it was desecration. He pledges 25% of his missionary work to Nephthys and 75% to Garl Glittergold for the next 13 weeks. Any response is [To verify]. [Pledge](../../Adventures/2026-12-05.md#dains-pledge-at-the-shrine)
 - **Offerings at the shrine.** Taleesh offers the dancing boots with goji berries beside Dain. Dain offers one spell slot as security for the 13-week pledge. [Offerings](../../Adventures/2026-12-05.md#offerings-at-the-shrine)
