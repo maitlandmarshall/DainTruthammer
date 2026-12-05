@@ -10,6 +10,10 @@
 
 - [Party] [Confirmed on 2026-12-05] [Ollyander](../Codex/Characters/Ollyander.md) holds **two unidentified red flowers** for Dain until they next see his father. [Flower samples](../Adventures/2026-12-05.md#red-flower-samples-for-dains-father)
 
+## Red Flower Sample in Taleesh's Care
+
+- [Party] [Confirmed on 2026-12-05] [Brother Taleesh](../Codex/Characters/Brother%20Taleesh.md) holds **one unidentified red flower** from Dain and has promised on his honour to look after it. [Taleesh's promise](../Adventures/2026-12-05.md#taleesh-accepts-the-flower)
+
 ## Items at Ollyander's Feet - 2026-12-05
 
 The items below were shown at Ollyander's feet. Their source is [To verify], including whether they came from the earlier bag recovered at the well. [Session and screenshot](../Adventures/2026-12-05.md#table-evidence)

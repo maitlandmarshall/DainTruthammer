@@ -2,8 +2,7 @@
 
 ## Active Session - 2026-12-05
 
-- [Party] **Dain offers Taleesh one red flower.** Taleesh initially declines. Dain asks again because he wants at least one sample to reach his father. Taleesh's answer is [To verify]. [Offer to Taleesh](../Adventures/2026-12-05.md#a-flower-for-taleesh-to-carry)
-- [Character-only] **Dain carries three unidentified red flowers.** [Party] He gives Ollyander **two** to look after until they next see his father. [Flower samples](../Adventures/2026-12-05.md#red-flower-samples-for-dains-father)
+- [Party] **Taleesh accepts one red flower** from Dain and promises on his honour to look after it. Ollyander holds **two** until they next see Dain's father. [Character-only] **Dain carries two** after giving one to Taleesh. [Flower samples](../Adventures/2026-12-05.md#red-flower-samples-for-dains-father) · [Taleesh's promise](../Adventures/2026-12-05.md#taleesh-accepts-the-flower)
 - [Character-only] Dain begins to doubt whether Kagrenac's priorities align with the party's. His instruction to clear the red flowers reflects his long-term aim of helping the Truthammer clan expand its territory while keeping out a drug trade that treats killing as business. [Dain's reasons](../Adventures/2026-12-05.md#dains-doubts-and-the-truthammer-goal)
 - [Party] **Brother Taleesh holds out his hand aboard the blimp.** Kagrenac wants to return to the tower, and Dain almost leaves to continue investigating the village. Taleesh asks Dain to come with them and trust him. Dain's reply and the party's next route are [To verify]. [Taleesh's invitation](../Adventures/2026-12-05.md#taleesh-holds-out-his-hand)
 - [Party] **Ollyander returns to the ship with an overflowing pile of wet red flowers.** Dain asks them to cut down and discard the flowers still in the fields. Any further cutting or disposal is [To verify]. [Flowers aboard](../Adventures/2026-12-05.md#wet-red-flowers-aboard)
