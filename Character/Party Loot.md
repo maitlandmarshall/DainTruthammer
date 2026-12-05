@@ -6,6 +6,10 @@
 - Shared party inventory and payments that are not Dain's personal gear.
 - [To verify] Confirm which party member physically carries each item when it matters for weight, access, theft risk, or use in combat.
 
+## Red Flower Samples in Ollyander's Care
+
+- [Party] [Confirmed on 2026-12-05] [Ollyander](../Codex/Characters/Ollyander.md) holds **two unidentified red flowers** for Dain until they next see his father. [Flower samples](../Adventures/2026-12-05.md#red-flower-samples-for-dains-father)
+
 ## Items at Ollyander's Feet - 2026-12-05
 
 The items below were shown at Ollyander's feet. Their source is [To verify], including whether they came from the earlier bag recovered at the well. [Session and screenshot](../Adventures/2026-12-05.md#table-evidence)
