@@ -404,5 +404,10 @@
     "fingerprint": "88e354b3dc7baf6de71ac5e21bdfbaeafff9eeac88cae49bb06aedcd758a75e5",
     "status": "confirmed",
     "message_id": "1578622855414022235"
+  },
+  "2026-12-05-008-dain-retreats-from-the-well": {
+    "fingerprint": "6fbafc92b01f4fac6ded254c58c63679eadbfdfa3f77dca204864a2522a516de",
+    "status": "confirmed",
+    "message_id": "1578629241824870431"
   }
 }
