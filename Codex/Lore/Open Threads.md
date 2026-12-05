@@ -4,6 +4,10 @@
 
 - [Active] Before Dain casts a spell with a listed gp component, remind Maitland to check the specific material, its availability and whether the spell consumes it. Record confirmed acquisitions and expenditure. [Costed spell components](../../Character/Inventory.md#costed-spell-components)
 
+## Flying Snakes Near the Blimp
+
+- [Active] [Party] Dain and Taleesh swing beneath the ship toward a swarm of flying snakes. Kagrenac's turn disrupts the arc and the rope snaps. The pair is **100 feet** from the swarm. Their altitude, next movement, the snakes' response and any link to the [earlier flying snakes](../Characters/Flying%20Snakes%20-%202026-10-10.md) are open. [Rope snap](../../Adventures/2026-12-05.md#the-rope-snaps-under-the-blimp)
+
 ## Burning Riverside Village
 
 - [Active] **The party's next destination.** [Party] Kagrenac wants to resume the main quest by returning to the tower. Dain nearly splits off to investigate the village, and Taleesh holds out his hand and asks Dain to come with them. Dain's decision, the party's next route and the tower's identity remain open. [Character-only] Dain starts to doubt whether Kagrenac is working toward the same ends as the party. [Taleesh's invitation](../../Adventures/2026-12-05.md#taleesh-holds-out-his-hand) · [Dain's doubts](../../Adventures/2026-12-05.md#dains-doubts-and-the-truthammer-goal)

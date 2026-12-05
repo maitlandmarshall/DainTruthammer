@@ -12,6 +12,8 @@ Jackson's lizardfolk monk, a desert survivor called the Keeper of the Dunes, car
 
 ## Status
 
+- [Party] [Confirmed on 2026-12-05] **Brother Taleesh swings under the blimp with Dain on his back.** Their rope snaps after Kagrenac turns the ship. The pair is **100 feet** from a swarm of flying snakes. What happens to them after the snap is [To verify]. [Rope snap](../../Adventures/2026-12-05.md#the-rope-snaps-under-the-blimp)
+
 - [Party] [Confirmed on 2026-12-05] **Brother Taleesh accepts one unidentified red flower from Dain** and promises on his honour to look after it. Dain wants at least one of the flowers to reach his father. [Taleesh's promise](../../Adventures/2026-12-05.md#taleesh-accepts-the-flower)
 
 - [Party] [Confirmed on 2026-12-05] **Brother Taleesh holds out his hand to Dain aboard the blimp.** As Dain nearly leaves to investigate the village, Taleesh asks him to come with the party and trust him. Dain's response is [To verify]. [Taleesh's invitation](../../Adventures/2026-12-05.md#taleesh-holds-out-his-hand)
