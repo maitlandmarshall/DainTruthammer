@@ -12,6 +12,8 @@ Jackson's lizardfolk monk, a desert survivor called the Keeper of the Dunes, car
 
 ## Status
 
+- [Party] [Confirmed on 2026-12-05] Ollyander's warning spooks Brother Taleesh and Dain during the manor search, and the group leaves the house. [Manor warning](../../Adventures/2026-12-05.md#a-warning-in-the-manor)
+
 - [Confirmed on 2026-12-05] Brother Taleesh receives **one moonstone worth 50 gp** from Dain. [Gift](../../Adventures/2026-12-05.md#a-moonstone-for-taleesh)
 
 - [Confirmed on 2026-12-05] Brother Taleesh is beside Dain at the shrine of Nephthys and offers the dancing boots with goji berries. The exact pair and any response are [To verify]. [Offerings](../../Adventures/2026-12-05.md#offerings-at-the-shrine)

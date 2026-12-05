@@ -2,7 +2,8 @@
 
 ## Active Session - 2026-12-05
 
-- **Dain and the party are back at the balloon.** Boarding, who has rejoined them and any onward travel are [To verify]. [Return](../Adventures/2026-12-05.md#back-at-the-balloon)
+- **Dain and his companions are out of the manor house.** Ollyander hears “run away” in their head halfway through the search and relays it to Dain. The warning spooks Dain and Brother Taleesh. The warning's source and their destination after leaving are [To verify]. [Manor warning](../Adventures/2026-12-05.md#a-warning-in-the-manor)
+- Earlier, Dain and the party return to the balloon. Boarding, who rejoined them there and the route to the manor are [To verify]. [Return](../Adventures/2026-12-05.md#back-at-the-balloon)
 - Dain gives Brother Taleesh a **50 gp moonstone** from the gemstone pool. [Gift](../Adventures/2026-12-05.md#a-moonstone-for-taleesh) · [Inventory](./Inventory.md#currency)
 - At the shrine, Brother Taleesh offers the dancing boots with goji berries beside Dain. Dain offers **one spell slot for 13 weeks** as security for his promise. The slot's level, effect on availability and any divine response are [To verify]. [Offerings](../Adventures/2026-12-05.md#offerings-at-the-shrine)
 - Earlier, Dain visits the riverside shrine of Nephthys. He apologises and pledges **25% of his missionary work to Nephthys** and **75% to Garl Glittergold** for **13 weeks**. Any response is [To verify]. [Pledge](../Adventures/2026-12-05.md#dains-pledge-at-the-shrine)

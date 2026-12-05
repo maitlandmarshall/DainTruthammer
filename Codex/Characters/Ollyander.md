@@ -11,6 +11,7 @@ Lachlan Pratt's new small hobbit-like player character, shell-shocked and knife-
 - DM: Tom.
 
 ## Status
+- [Party] [Confirmed on 2026-12-05] Ollyander hears **“run away”** in their head partway through the manor search and relays the warning to Dain. The group leaves the house. The voice's source is [To verify]. [Manor warning](../../Adventures/2026-12-05.md#a-warning-in-the-manor)
 - [Party] [Confirmed] Arrived at camp during the 2026-05-30 session.
 - [Party] [Confirmed] Lachlan's new character after his previous character was reported captured by a gargantuan vulture-type creature.
 - [To verify] Exact ancestry/species, class, name spelling, and relationship to Lachlan's previous character.
