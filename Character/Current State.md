@@ -2,6 +2,7 @@
 
 ## Active Session - 2026-12-05
 
+- [Table report] **The important historical book and the rest of the ground loot are lost.** Dain keeps the engraved bone dice, and Ollyander keeps the Lion mask. [Loss report](../Adventures/2026-12-05.md#the-lost-historical-book)
 - **Dain disengages and runs from the well after casting Expeditious Retreat.** He resists four possession attempts, and one ghost returns down the well opening. Dain's route, destination and the encounter's outcome are [To verify]. [Retreat](../Adventures/2026-12-05.md#dain-retreats-from-the-well)
 - [Party] Christina starts running away from the fight toward the haunted mansion. Her arrival is [To verify]. [Session](../Adventures/2026-12-05.md#christina-runs-toward-the-mansion)
 - **Two ghosts attack Dain outside the well. Both miss.** Attack rolls and the exact number of ghosts are [To verify]. [Earlier attacks](../Adventures/2026-12-05.md#two-ghosts-miss-dain)

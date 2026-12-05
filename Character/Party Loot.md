@@ -10,21 +10,21 @@
 
 The items below were shown at Ollyander's feet. Their source is [To verify], including whether they came from the earlier bag recovered at the well. [Session and screenshot](../Adventures/2026-12-05.md#table-evidence)
 
-| Entry | Listed items |
-| --- | --- |
-| Coinage, 471 gp equivalent | 230 gp, 2,000 sp and 4,100 cp |
-| Three gems at 10 gp each | Rhodochrosite, banded agate and eye agate |
-| Four gems at 50 gp each | Onyx, two citrines and chrysoprase |
-| Two art objects at 25 gp each | A pair of engraved bone dice and a silver ewer |
-| Mundane item | An extensive historical record. Its format and subject are clipped or unreported. |
-| Common magic items | Clockwork Amulet, Book of Instant Copying, Unbreakable Arrow, Rope Caster and Ersatz Eye |
-| Other magic items | A 2nd-level spell scroll, Dramus's Dancing Shoes and Masks of the Sacred Beasts (Lion) |
+| Entry | Listed items | Outcome |
+| --- | --- | --- |
+| Coinage, 471 gp equivalent | 230 gp, 2,000 sp and 4,100 cp | Lost |
+| Three gems at 10 gp each | Rhodochrosite, banded agate and eye agate | Lost |
+| Four gems at 50 gp each | Onyx, two citrines and chrysoprase | Lost |
+| Two art objects at 25 gp each | A pair of engraved bone dice and a silver ewer | Dain keeps the dice. The ewer is lost. |
+| Mundane item | An important book containing an extensive historical record | Lost. Title and subject [To verify]. |
+| Common magic items | Clockwork Amulet, Book of Instant Copying, Unbreakable Arrow, Rope Caster and Ersatz Eye | Lost |
+| Other magic items | A 2nd-level spell scroll, Dramus's Dancing Shoes and Masks of the Sacred Beasts (Lion) | Ollyander keeps the Lion mask. The scroll and shoes are lost. |
 
 - [Derived] The coinage, gems and art objects in the original list total **751 gp** at the listed values.
 - [Confirmed] Dain takes the **pair of engraved bone dice (25 gp)**. [Inventory](./Inventory.md#adventuring-gear)
 - [Confirmed] Ollyander has and wears the **Lion mask from Masks of the Sacred Beasts**. Attunement is [To verify]. [Session](../Adventures/2026-12-05.md#dice-and-lion-mask)
-- [To verify] Ownership and allocation of the remaining items.
-- The scroll listing shows **Darkvision** as the generated spell. The cropped link opens a list of 2nd-level spells. Tom's final choice is [To verify]. [Loot generator source](https://github.com/5etools-mirror-3/5etools-src/blob/main/js/lootgen/lootgen-magicitem.js#L14-L45)
+- [Table report] Everything left on the ground is lost. The lost coinage, gems and silver ewer total **726 gp** at the listed values. Circumstances, whereabouts and recovery are [To verify]. [Loss report](../Adventures/2026-12-05.md#the-lost-historical-book)
+- The lost scroll's listing shows **Darkvision** as the generated spell. The cropped link opens a list of 2nd-level spells. Tom's final choice was unreported. [Loot generator source](https://github.com/5etools-mirror-3/5etools-src/blob/main/js/lootgen/lootgen-magicitem.js#L14-L45)
 
 ## Recovered From the Village Well
 
