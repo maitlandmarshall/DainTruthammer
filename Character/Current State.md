@@ -2,8 +2,9 @@
 
 ## Active Session - 2026-12-05
 
+- **Dain is at the riverside shrine of Nephthys.** He apologises and pledges **25% of his missionary work to Nephthys** and **75% to Garl Glittergold** for **13 weeks**. Any response is [To verify]. [Pledge](../Adventures/2026-12-05.md#dains-pledge-at-the-shrine)
 - [Table report] **The important historical book and the rest of the ground loot are lost.** Dain keeps the engraved bone dice, and Ollyander keeps the Lion mask. [Loss report](../Adventures/2026-12-05.md#the-lost-historical-book)
-- **Dain disengages and runs from the well after casting Expeditious Retreat.** He resists four possession attempts, and one ghost returns down the well opening. Dain's route, destination and the encounter's outcome are [To verify]. [Retreat](../Adventures/2026-12-05.md#dain-retreats-from-the-well)
+- **Dain disengages and runs from the well after casting Expeditious Retreat.** He resists four possession attempts, and one ghost returns down the well opening. Dain's route and the encounter's outcome are [To verify]. [Retreat](../Adventures/2026-12-05.md#dain-retreats-from-the-well)
 - [Party] Christina starts running away from the fight toward the haunted mansion. Her arrival is [To verify]. [Session](../Adventures/2026-12-05.md#christina-runs-toward-the-mansion)
 - **Two ghosts attack Dain outside the well. Both miss.** Attack rolls and the exact number of ghosts are [To verify]. [Earlier attacks](../Adventures/2026-12-05.md#two-ghosts-miss-dain)
 - **Dain is outside the village well opening.** Brother Taleesh pulls him clear and moves him away from the ghost lizard. Dain passes the Horrifying Visage save. Taleesh critically fails and ages **40 years**. Dain's exact position, current HP, spell slots and initiative are [To verify]. [Rescue at the well](../Adventures/2026-12-05.md#taleesh-pulls-dain-clear)
