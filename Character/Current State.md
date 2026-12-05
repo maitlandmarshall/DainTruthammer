@@ -2,6 +2,8 @@
 
 ## Active Session - 2026-12-05
 
+- **Dain asks Ollyander to gather all the red flowers** from the fields by the manor. Ollyander's response and any amount gathered are [To verify]. [Flower lead](../Adventures/2026-12-05.md#a-lead-on-the-red-flowers)
+- [Character-only] Dain recalls accounts of uncommon hidden villages that grew crops for drugs and suspects the red flowers could be such a crop. Their identity and actual use are [To verify]. [Flower lead](../Adventures/2026-12-05.md#a-lead-on-the-red-flowers)
 - **Dain circles outside the village walls.** He sees flames in the village and observes that it occupies a clearing in dense forest. The fire's cause and his exact position after the circuit are [To verify]. [Circuit](../Adventures/2026-12-05.md#around-the-village-walls)
 - [Character-only] Dain suspects the fire is recent and wonders whether forest cover or invisibility once hid the village. [Circuit](../Adventures/2026-12-05.md#around-the-village-walls)
 - Earlier, Dain and his companions leave the manor house. Ollyander hears “run away” in their head halfway through the search and relays it to Dain. The warning spooks Dain and Brother Taleesh. The warning's source and the other party members' positions after leaving are [To verify]. [Manor warning](../Adventures/2026-12-05.md#a-warning-in-the-manor)
