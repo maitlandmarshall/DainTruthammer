@@ -2,7 +2,7 @@
 
 ## Active Session - 2026-12-05
 
-- [Party] **Dain is in free fall after letting go of Taleesh.** He casts **Web** and entangles **two flying snakes**. His altitude, Taleesh's next movement and any damage are [To verify]. [Web in free fall](../Adventures/2026-12-05.md#dain-casts-web-in-free-fall)
+- [Party] **Dain and Taleesh levitate in midair after free fall.** Flying snakes pass by them. The cause and duration of the levitation, their altitude and the fate of the two snakes Dain caught with Web are [To verify]. [An awkward float](../Adventures/2026-12-05.md#an-awkward-float)
 - [Party] At the rope snap beneath the blimp, Dain and Taleesh are **100 feet from the swarm**. That distance precedes the Web cast. [Rope snap](../Adventures/2026-12-05.md#the-rope-snaps-under-the-blimp)
 - [Party] **Taleesh accepts one red flower** from Dain and promises on his honour to look after it. Ollyander holds **two** until they next see Dain's father. [Character-only] **Dain carries two** after giving one to Taleesh. [Flower samples](../Adventures/2026-12-05.md#red-flower-samples-for-dains-father) · [Taleesh's promise](../Adventures/2026-12-05.md#taleesh-accepts-the-flower)
 - [Character-only] Dain begins to doubt whether Kagrenac's priorities align with the party's. His instruction to clear the red flowers reflects his long-term aim of helping the Truthammer clan expand its territory while keeping out a drug trade that treats killing as business. [Dain's reasons](../Adventures/2026-12-05.md#dains-doubts-and-the-truthammer-goal)
@@ -320,7 +320,7 @@
 
 ## Combat Snapshot
 
-- [Party] **Dain is in free fall and two flying snakes are entangled in Web.** Altitude, current range, initiative, formal conditions and what happens next are [To verify]. [Web in free fall](../Adventures/2026-12-05.md#dain-casts-web-in-free-fall)
+- [Party] **Dain and Taleesh levitate as flying snakes pass them.** Dain caught two in Web during the fall. The current status of those two, altitude and initiative are [To verify]. [Web in free fall](../Adventures/2026-12-05.md#dain-casts-web-in-free-fall) · [An awkward float](../Adventures/2026-12-05.md#an-awkward-float)
 - [Derived standard effect] **Web requires concentration.** Its anchoring and how long it stays in effect are [To verify]. [2014 Web rules](https://www.dndbeyond.com/spells/2299-web)
 - Earlier at the well, Dain casts Expeditious Retreat, disengages and runs away. He resists four possession attempts. Whether the ghosts followed is [To verify]. [Retreat](../Adventures/2026-12-05.md#dain-retreats-from-the-well)
 - [Rules reference] Under standard 2014 Ghost rules, each successful save gives 24 hours of immunity to the Possession of the ghost that made that attempt. The ghosts involved in each attempt are [To verify]. [Ghost rules](https://www.dndbeyond.com/sources/dnd/basic-rules-2014/monster-stat-blocks-g#Ghost)

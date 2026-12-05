@@ -6,7 +6,7 @@
 
 ## Flying Snakes Near the Blimp
 
-- [Active] [Party] At the rope snap, Dain and Taleesh are **100 feet** from a swarm of flying snakes. Dain then lets go of Taleesh, catches **two flying snakes** in Web and continues in free fall. Dain's altitude, Taleesh's next move, the snakes' response and any link to the [earlier flying snakes](../Characters/Flying%20Snakes%20-%202026-10-10.md) are open. [Rope snap](../../Adventures/2026-12-05.md#the-rope-snaps-under-the-blimp) · [Web in free fall](../../Adventures/2026-12-05.md#dain-casts-web-in-free-fall)
+- [Active] [Party] Dain and Taleesh go from free fall to levitating while flying snakes pass them. Dain caught two snakes in Web during the fall. What causes the levitation, the pair's next movement, the fate of the two snakes in Web and any link to the [earlier flying snakes](../Characters/Flying%20Snakes%20-%202026-10-10.md) are open. [Web in free fall](../../Adventures/2026-12-05.md#dain-casts-web-in-free-fall) · [An awkward float](../../Adventures/2026-12-05.md#an-awkward-float)
 
 ## Burning Riverside Village
 
