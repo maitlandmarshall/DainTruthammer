@@ -46,7 +46,8 @@ Maitland missed this session and supplied the recap on 2026-12-05. The date of p
 
 ### Recovery From the Well Opening
 
-- The rats were defeated. The line “Elizabeth were defeated” leaves the identity and outcome of any other combatants [To verify], including the four snake-like figures.
+- The rats were defeated. The line “Elizabeth were defeated” remains ambiguous.
+- [Clarified on 2026-12-05] The party killed snake people in this session. Their ghosts return when Dain later enters the well. Which of the four emerging figures were killed is [To verify]. [Next session](./2026-12-05.md#dain-enters-the-well)
 - Someone went down into the opening. The continuation describes objects being pushed out of the hole and someone emerging with a bag full of gold and objects. The first-person speaker shows the bag to the others and nods. The speaker and carrier, the contents and any distribution are [To verify]. [Party Loot](../Character/Party%20Loot.md#recovered-from-the-village-well)
 
 - **[Prompt]**

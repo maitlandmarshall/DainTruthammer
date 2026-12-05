@@ -2,14 +2,15 @@
 
 ## Active Session - 2026-12-05
 
-- Dain and Brother Taleesh each try to identify the red flowers in fields next to the mansion. Both are unable to identify them. Any sample collection, Dain's exact position and current HP and spell slots remain [To verify]. [Session](../Adventures/2026-12-05.md#red-flowers-by-the-mansion)
+- **Dain is inside the opening where the village well stood.** Ollyander tells him there are snake-people corpses below. Dain asks others to check, then enters. Ghosts of snake people the party killed in the previous session return and combat starts immediately. Dain's depth, current HP and spell slots, allies' positions and initiative are [To verify]. [Well encounter](../Adventures/2026-12-05.md#dain-enters-the-well)
+- Earlier, Dain and Brother Taleesh each try to identify the red flowers next to the mansion. Both are unable to identify them. Sample collection is [To verify]. [Session](../Adventures/2026-12-05.md#red-flowers-by-the-mansion)
 - [Table reminder] Check and record priced materials before Dain casts. [Costed spell components](./Inventory.md#costed-spell-components)
 
 ## Latest Party Report
 
 - [Table-side] **Kagrenac saw illusion magic through the mansion window. Inside the well was a mass of dead bodies, all warped and snake-like.** The illusion's purpose and the cause of the warping are [To verify], along with Dain's awareness of these discoveries. [Village discoveries](../Adventures/Undated%20-%20Burning%20Riverside%20Village.md#mansion-and-well-discoveries)
 - [Table-side] At the well in the unnamed riverside village, **the rats were defeated and someone came out of the opening with a bag of gold and objects**. Who carried it and where Dain was are open. [Recovery](../Adventures/Undated%20-%20Burning%20Riverside%20Village.md#recovery-from-the-well-opening)
-- [Earlier recap] The excavation beside the well gave way and four snake-like figures emerged, two winged and two wingless. The figures' outcomes are [To verify]. The transcript mentions damage and possible half HP with no clear subject. [Tom's recap](../Adventures/Undated%20-%20Burning%20Riverside%20Village.md#toms-recap)
+- [Earlier recap] The excavation beside the well gave way and four snake-like figures emerged, two winged and two wingless. The party killed snake people last session. Which of those four were killed is [To verify]. The transcript mentions damage and possible half HP with no clear subject. [Tom's recap](../Adventures/Undated%20-%20Burning%20Riverside%20Village.md#toms-recap)
 - [Table-side] In the [missed-session catch-up](../Adventures/Undated%20-%20Burning%20Riverside%20Village.md), the party follows the river south to a village with about half of it on fire. Some party members were possessed by ghosts and are reported okay again.
 - [To verify] Dain's participation and what he knows in-world about the missed session. His personal HP and spell resources since the 10 October account remain open.
 
@@ -291,7 +292,8 @@
 
 ## Combat Snapshot
 
-- Current concentration: **[Expeditious Retreat](../Codex/Powers/Expeditious%20Retreat.md)** [Derived from the confirmed cast and standard 2014 spell]. Dain explicitly ended Suggestion on the smarter captive. He now runs back toward the approach-route bottleneck; distance/formal Dash and a later Expeditious Retreat ending are unreported. [Official spell](https://www.dndbeyond.com/spells/2088-expeditious-retreat).
+- Encounter: Dain is in the village well opening as the snake-people ghosts return. Initiative and current concentration are [To verify]. [Well encounter](../Adventures/2026-12-05.md#dain-enters-the-well)
+- Last recorded concentration: **[Expeditious Retreat](../Codex/Powers/Expeditious%20Retreat.md)** during the earlier goblin camp fight on 2026-10-10. Dain explicitly ended Suggestion on the smarter captive at that time. [Session](../Adventures/2026-10-10.md)
 
 - Dagger: `+5`, `1d4+2` piercing
 - Quarterstaff: `+5`, `1d6+2` bludgeoning
