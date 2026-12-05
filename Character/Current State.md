@@ -2,10 +2,10 @@
 
 ## Active Session - 2026-12-05
 
+- **Dain disengages and runs from the well after casting Expeditious Retreat.** He resists four possession attempts, and one ghost returns down the well opening. Dain's route, destination and the encounter's outcome are [To verify]. [Retreat](../Adventures/2026-12-05.md#dain-retreats-from-the-well)
 - [Party] Christina starts running away from the fight toward the haunted mansion. Her arrival is [To verify]. [Session](../Adventures/2026-12-05.md#christina-runs-toward-the-mansion)
-- **Two ghosts attack Dain outside the well. Both miss.** Attack rolls and the exact number of ghosts are [To verify]. [Latest exchange](../Adventures/2026-12-05.md#two-ghosts-miss-dain)
+- **Two ghosts attack Dain outside the well. Both miss.** Attack rolls and the exact number of ghosts are [To verify]. [Earlier attacks](../Adventures/2026-12-05.md#two-ghosts-miss-dain)
 - **Dain is outside the village well opening.** Brother Taleesh pulls him clear and moves him away from the ghost lizard. Dain passes the Horrifying Visage save. Taleesh critically fails and ages **40 years**. Dain's exact position, current HP, spell slots and initiative are [To verify]. [Rescue at the well](../Adventures/2026-12-05.md#taleesh-pulls-dain-clear)
-- [Character-only] Dain considers retreat. The party's next move is open. [Rescue at the well](../Adventures/2026-12-05.md#taleesh-pulls-dain-clear)
 - Earlier, Dain entered the well after Ollyander reported snake-people corpses below. The ghosts return as he enters and combat begins immediately. Brother Taleesh is the only party member who avoids surprise. [Well encounter](../Adventures/2026-12-05.md#dain-enters-the-well)
 - [Table report] Kagrenac's funeral rite on the well reportedly caused the ghosts' return through the town god. Whether Dain learned this in play is [To verify]. [Funeral rite](../Adventures/2026-12-05.md#funeral-rite-at-the-well)
 - Earlier, Dain and Brother Taleesh each try to identify the red flowers next to the mansion. Both are unable to identify them. Sample collection is [To verify]. [Session](../Adventures/2026-12-05.md#red-flowers-by-the-mansion)
@@ -266,7 +266,9 @@
 
 ## Resources
 
-- Latest Dain spell use, 2026-10-10: **[Expeditious Retreat](../Codex/Powers/Expeditious%20Retreat.md)** is cast; Dain explicitly drops concentration on [Suggestion](../Codex/Powers/Suggestion.md), ending it on the smarter captive. [Derived standard 2014 effect] Concentration now supports Expeditious Retreat, up to 10 minutes; actual elapsed duration and later ending are unreported. Casting level/source/expenditure and current remaining slots stay [To verify]. [Official spell](https://www.dndbeyond.com/spells/2088-expeditious-retreat).
+- Latest reported cast, 2026-12-05: Dain casts **[Expeditious Retreat](../Codex/Powers/Expeditious%20Retreat.md)** at the well. Standard casting starts concentration for up to 10 minutes. Casting source, slot level, remaining spell slots and elapsed duration are [To verify]. [Retreat](../Adventures/2026-12-05.md#dain-retreats-from-the-well)
+
+- Earlier cast, 2026-10-10: Dain casts **Expeditious Retreat** and explicitly drops concentration on [Suggestion](../Codex/Powers/Suggestion.md), ending it on the smarter captive. Casting level, expenditure, elapsed duration and ending of that cast are unreported. [Session](../Adventures/2026-10-10.md)
 
 - Preceding Dain spell use, 2026-10-10: **[Chromatic Orb](../Codex/Powers/Chromatic%20Orb.md) through the fire pit and both walls of the main tent.** Casting level, numerical expenditure and slot versus Magic Initiate use remain [To verify]. The known spell is not newly learned; no exact remaining slot/use total is inferred.
 
@@ -297,8 +299,9 @@
 
 ## Combat Snapshot
 
-- Encounter: Dain is outside the village well. He passes Horrifying Visage and two ghosts miss him. Initiative, whose turn it is and current concentration are [To verify]. [Latest exchange](../Adventures/2026-12-05.md#two-ghosts-miss-dain)
-- Last recorded concentration: **[Expeditious Retreat](../Codex/Powers/Expeditious%20Retreat.md)** during the earlier goblin camp fight on 2026-10-10. Dain explicitly ended Suggestion on the smarter captive at that time. [Session](../Adventures/2026-10-10.md)
+- Encounter: Dain casts Expeditious Retreat, disengages and runs from the well. He resists four possession attempts. Initiative, whose turn it is and whether the ghosts are still pursuing are [To verify]. [Retreat](../Adventures/2026-12-05.md#dain-retreats-from-the-well)
+- [Derived standard 2014 effect] Dain starts concentrating on **Expeditious Retreat** at the well. Any later change is [To verify]. [Spell rules](https://www.dndbeyond.com/spells/2088-expeditious-retreat)
+- [Rules reference] Under standard 2014 Ghost rules, each successful save gives 24 hours of immunity to the Possession of the ghost that made that attempt. The ghosts involved in each attempt are [To verify]. [Ghost rules](https://www.dndbeyond.com/sources/dnd/basic-rules-2014/monster-stat-blocks-g#Ghost)
 
 - Dagger: `+5`, `1d4+2` piercing
 - Quarterstaff: `+5`, `1d6+2` bludgeoning
