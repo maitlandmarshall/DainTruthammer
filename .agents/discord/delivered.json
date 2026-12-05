@@ -369,5 +369,10 @@
     "fingerprint": "bf8a949158f521db7c35b54a531c928d5f00efa19dba64d39cafd93583103184",
     "status": "confirmed",
     "message_id": "1558473467106562148"
+  },
+  "2026-12-05-001-opening-burning-village": {
+    "fingerprint": "b074dee4aabfeac0c1f9b303d1c7bb3441e48836632d39c9fc4e2c8cc17001df",
+    "status": "confirmed",
+    "message_id": "1578579389140963398"
   }
 }

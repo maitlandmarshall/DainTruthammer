@@ -35,3 +35,7 @@ Maitland missed this session and supplied the recap on 2026-12-05. The date of p
 ![Establishing illustration of the burning village beside the river](./Undated%20-%20Burning%20Riverside%20Village/burning-village-establishing.png)
 
 Built-in imagegen used the [earlier river illustration](./2026-10-10/riverbank-quiet-spell-research.png) as a style reference. The bridge, buildings, terrain and sunset are illustrative.
+
+## Discord
+
+- [Opening scene in THe](https://discord.com/channels/958554312185884723/1497086827365142530/1578579389140963398)
