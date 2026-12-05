@@ -2,6 +2,7 @@
 
 ## Active Session - 2026-12-05
 
+- Dain gives Brother Taleesh a **50 gp moonstone** from the gemstone pool. [Gift](../Adventures/2026-12-05.md#a-moonstone-for-taleesh) · [Inventory](./Inventory.md#currency)
 - **Brother Taleesh is beside Dain at the shrine.** He offers the dancing boots with goji berries. Dain offers **one spell slot for 13 weeks** as security for his promise. The slot's level, effect on availability and any divine response are [To verify]. [Offerings](../Adventures/2026-12-05.md#offerings-at-the-shrine)
 - **Dain is at the riverside shrine of Nephthys.** He apologises and pledges **25% of his missionary work to Nephthys** and **75% to Garl Glittergold** for **13 weeks**. Any response is [To verify]. [Pledge](../Adventures/2026-12-05.md#dains-pledge-at-the-shrine)
 - [Earlier table report] The important historical book and the loot left on the ground were reported lost. Dain keeps the engraved bone dice, and Ollyander keeps the Lion mask. The dancing boots in Taleesh's offering may be the shoes from that pile. [Loss report](../Adventures/2026-12-05.md#the-lost-historical-book) · [Loot ledger](./Party%20Loot.md#items-at-ollyanders-feet---2026-12-05)

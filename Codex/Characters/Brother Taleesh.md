@@ -12,6 +12,8 @@ Jackson's lizardfolk monk, a desert survivor called the Keeper of the Dunes, car
 
 ## Status
 
+- [Confirmed on 2026-12-05] Brother Taleesh receives **one moonstone worth 50 gp** from Dain. [Gift](../../Adventures/2026-12-05.md#a-moonstone-for-taleesh)
+
 - [Confirmed on 2026-12-05] Brother Taleesh is beside Dain at the shrine of Nephthys and offers the dancing boots with goji berries. The exact pair and any response are [To verify]. [Offerings](../../Adventures/2026-12-05.md#offerings-at-the-shrine)
 
 - [Party] [Confirmed on 2026-12-05] Brother Taleesh pulls Dain out of the well and moves him away from the ghost lizard. Taleesh then critically fails his Horrifying Visage save and **ages 40 years**. His age before the effect, any ongoing frightened condition and any reversal are [To verify]. [Rescue at the well](../../Adventures/2026-12-05.md#taleesh-pulls-dain-clear)
