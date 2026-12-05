@@ -2,6 +2,8 @@
 
 ## Latest Party Report
 
+- [Table-side] At the well in the unnamed riverside village, **the rats were defeated and someone came out of the opening with a bag of gold and objects**. Who carried it and where Dain was are open. [Recovery](../Adventures/Undated%20-%20Burning%20Riverside%20Village.md#recovery-from-the-well-opening)
+- [Earlier recap] The excavation beside the well gave way and four snake-like figures emerged, two winged and two wingless. The figures' outcomes are [To verify]. The transcript mentions damage and possible half HP with no clear subject. [Tom's recap](../Adventures/Undated%20-%20Burning%20Riverside%20Village.md#toms-recap)
 - [Table-side] In the [missed-session catch-up](../Adventures/Undated%20-%20Burning%20Riverside%20Village.md), the party follows the river south to a village with about half of it on fire. Some party members were possessed by ghosts and are reported okay again.
 - [To verify] Dain's in-world presence, whereabouts, knowledge and current condition during this leg. The 10 October snapshot below is the last dated record of his personal state.
 

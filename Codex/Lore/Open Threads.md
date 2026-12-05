@@ -2,8 +2,11 @@
 
 ## Burning Riverside Village
 
+- [Latest] Someone came out of the opening at the well with **a bag of gold and objects**. The first-person speaker shows the bag and nods. Confirm who went down and who holds the bag, the gold amount and what the objects are. [Party Loot](../../Character/Party%20Loot.md#recovered-from-the-village-well)
+- [Open] The excavation beside the well gave way and **four snake-like figures emerged, two winged and two wingless**. Their identities and outcomes and the slab's condition are open. The slab appeared magical and one ghost was seen going down the well. [Tom's recap and table map](../../Adventures/Undated%20-%20Burning%20Riverside%20Village.md#toms-recap)
+- [Resolved] The rats were defeated after running into town. [Open] An offering was made to Nephthys. Confirm what it was and whether it played any part in the rats' appearance. [Village entry](../Places/Unnamed%20Riverside%20Village.md)
 - [Open] The party followed the river south to an unnamed village with about half of it on fire. Confirm the village's name, the fire's cause and current state, and what happened to the villagers. [Missed-session catch-up](../../Adventures/Undated%20-%20Burning%20Riverside%20Village.md)
-- [Resolved as reported] Some party members were possessed by ghosts and are okay again. Which members were affected, how the possession ended, and what became of the ghosts are [To verify].
+- [Resolved as reported] Some party members were possessed and are okay again. Tom adds that a ghost made one unidentified member step or jump off a roof. Their identities, how the possession ended and the ghosts' later fate are [To verify].
 - [To verify] Dain's whereabouts and in-world knowledge. Carry forward the [kill orders](#kill-orders-and-unfamiliar-portraits), [rescue mission](#recover-the-cults-captives) and [northern forest reminder](#visit-the-northern-dark-forest) as separate leads.
 
 ## Earlier Camp Leads - 2026-10-10

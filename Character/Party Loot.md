@@ -6,6 +6,11 @@
 - Shared party inventory and payments that are not Dain's personal gear.
 - [To verify] Confirm which party member physically carries each item when it matters for weight, access, theft risk, or use in combat.
 
+## Recovered From the Village Well
+
+- [Reported] Objects were pushed out of the opening at the well, and someone emerged with **a bag full of gold and objects**. The first-person speaker showed the bag to the others and nodded. [Session catch-up](../Adventures/Undated%20-%20Burning%20Riverside%20Village.md#recovery-from-the-well-opening)
+- [To verify] Climber, speaker and current holder, amount and form of the gold, identity and value of the objects, and ownership or distribution. The find is pending an inventory before it can be counted in the party pot.
+
 ## Guano In The Bag Of Holding - 2026-10-10
 
 - [Confirmed current stock] **Guano is in the Bag of Holding**, according to Maitland's 2026-10-10 narration. Amount and weight are [To verify].
