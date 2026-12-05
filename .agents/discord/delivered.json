@@ -424,5 +424,10 @@
     "fingerprint": "b0efe959237ca945c0025779b2e9f333634641dbbe95d75dc226381a4741b46f",
     "status": "confirmed",
     "message_id": "1578648072857329707"
+  },
+  "2026-12-05-012-moonstone-for-taleesh": {
+    "fingerprint": "2f31ded90b32f7a4e6cc1752dd77ebc6c0120c43bed97919003b61619ed1c3a5",
+    "status": "confirmed",
+    "message_id": "1578651340471533630"
   }
 }
