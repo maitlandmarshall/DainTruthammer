@@ -1,12 +1,17 @@
 # Current State
 
+## Active Session - 2026-12-05
+
+- Dain and Brother Taleesh each try to identify the red flowers in fields next to the mansion. Both are unable to identify them. Any sample collection, Dain's exact position and current HP and spell slots remain [To verify]. [Session](../Adventures/2026-12-05.md#red-flowers-by-the-mansion)
+- [Table reminder] Check and record priced materials before Dain casts. [Costed spell components](./Inventory.md#costed-spell-components)
+
 ## Latest Party Report
 
 - [Table-side] **Kagrenac saw illusion magic through the mansion window. Inside the well was a mass of dead bodies, all warped and snake-like.** The illusion's purpose and the cause of the warping are [To verify], along with Dain's awareness of these discoveries. [Village discoveries](../Adventures/Undated%20-%20Burning%20Riverside%20Village.md#mansion-and-well-discoveries)
 - [Table-side] At the well in the unnamed riverside village, **the rats were defeated and someone came out of the opening with a bag of gold and objects**. Who carried it and where Dain was are open. [Recovery](../Adventures/Undated%20-%20Burning%20Riverside%20Village.md#recovery-from-the-well-opening)
 - [Earlier recap] The excavation beside the well gave way and four snake-like figures emerged, two winged and two wingless. The figures' outcomes are [To verify]. The transcript mentions damage and possible half HP with no clear subject. [Tom's recap](../Adventures/Undated%20-%20Burning%20Riverside%20Village.md#toms-recap)
 - [Table-side] In the [missed-session catch-up](../Adventures/Undated%20-%20Burning%20Riverside%20Village.md), the party follows the river south to a village with about half of it on fire. Some party members were possessed by ghosts and are reported okay again.
-- [To verify] Dain's in-world presence, whereabouts, knowledge and current condition during this leg. The 10 October snapshot below is the last dated record of his personal state.
+- [To verify] Dain's participation and what he knows in-world about the missed session. His personal HP and spell resources since the 10 October account remain open.
 
 ## Source
 - [Confirmed] Baseline imported from [Dicfuc_164465751.pdf](../Dicfuc_164465751.pdf) on 2026-04-18.

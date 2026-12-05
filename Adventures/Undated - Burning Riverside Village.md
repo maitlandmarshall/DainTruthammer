@@ -16,6 +16,7 @@ Maitland missed this session and supplied the recap on 2026-12-05. The date of p
 ## Links
 
 - [Last dated session](./2026-10-10.md)
+- [Next recorded session](./2026-12-05.md)
 - [Unnamed Riverside Village](../Codex/Places/Unnamed%20Riverside%20Village.md)
 - [Village follow-up](../Codex/Lore/Open%20Threads.md#burning-riverside-village)
 

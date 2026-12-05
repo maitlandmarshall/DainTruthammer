@@ -9,6 +9,25 @@
 - [Confirmed] Imported from [Dicfuc_164465751.pdf](../Dicfuc_164465751.pdf) on 2026-04-18.
 - [To verify] The sheet does not distinguish clearly between equipped, worn, and stowed items, so this file preserves what is listed.
 
+## Costed Spell Components
+
+**Standing reminder from 2026-12-05.** Before casting a spell with a listed gp value for a component, check and call out the exact material and whether Dain has it. Record quantities acquired and spent. Keep reusable components on hand and deduct consumed materials when their use is confirmed. [2014 material component rules](https://www.dndbeyond.com/sources/dnd/basic-rules-2014/spellcasting#MaterialM)
+
+There is no confirmed stock of a priced spell component in Dain's inventory.
+
+| Spell | Material to track | Use | Dain's stock |
+| --- | --- | --- | --- |
+| Chromatic Orb | Diamond worth at least 50 gp | Reusable | [To verify] The archive records castings. The diamond's source and present holder are unknown. [2014 spell reference](https://www.dndbeyond.com/posts/535-spell-spotlight-chromatic-orb) |
+| Find Familiar | 10 gp of charcoal, incense and herbs, burned in a brass brazier | The materials are consumed each cast | [To verify] Dain's supplies and brazier access are unrecorded. Confirm whether any of the party stock is available and suitable. The spell's transcription status is also open. [2014 spell](https://www.dndbeyond.com/spells/2097-find-familiar) |
+| Magic Mouth | A bit of honeycomb and at least 10 gp of jade dust | Consumed each cast | [To verify] Honeycomb and jade dust are unrecorded. The spell is learned and zero scrolls remain. [2014 spell](https://www.dndbeyond.com/spells/2177-magic-mouth) |
+
+## Other Ingredient Stock
+
+- [Personal] An opened half-pound sack contained coarse dark-grey gunpowder. The amount left and whether it matches the later smoke powder are [To verify]. [Sack record](../Codex/Items/Half-Pound%20Sack%20From%20Glittergold%20Gnomes.md)
+- [Party] Burdock (10 oz, worth 1 gp total) and ginseng (2 oz, worth 4 gp total) were received as payment. The Bag of Holding held guano, and the ship tracker lists incense. Carrier, access and current supplies are [To verify]. [Party Loot](./Party%20Loot.md)
+- [To verify] Dain's component pouch or arcane focus and any supply of winter wolf urine for the custom Yellow Snow Coat. The custom spell calls for a flask per jacket and gives no gp value. [Custom spell](../Codex/Powers/Truthhammers%20Yellow%20Snow%20Coat.md)
+- [Observed] Dain and Brother Taleesh could not identify the red flowers by the mansion. Collection is unreported. [Session](../Adventures/2026-12-05.md#red-flowers-by-the-mansion)
+
 ## Currency
 - [Party treasure discovery] **Precious gems worth 5,000 gp in total** found in the creature-trail cave. Collection, carrier and distribution remain unreported; no personal share is assigned. [Gem find](./Party%20Loot.md#precious-gems---creature-trail-cave---2026-10-03)
 - [Party] [To verify] The [current party shares tracker](./Party%20Loot.md#coin-pot-and-shares), imported 2026-09-12, lists `Dane` with an allocation of `143 gp`, `92.5 ep`, `262.375 sp` and displayed `155.5555556 cp`. `Dane = Dain` is [Inferred]; actual distribution is unconfirmed. These values do not overwrite the personal purse below.

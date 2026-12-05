@@ -2,6 +2,7 @@
 
 ## Spellcasting Summary
 - Rules version: **2014** [Confirmed clarification on 2026-10-03]. Stinking Cloud follows its legacy spell text.
+- Check the [priced component ledger](./Inventory.md#costed-spell-components) before casting a spell that lists a material cost.
 - Class: Wizard 5 / School of Conjuration [Level-up choice confirmed on 2026-09-12]
 - Spellcasting Ability: INT
 - Spell Save DC: 16
