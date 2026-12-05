@@ -434,5 +434,10 @@
     "fingerprint": "7cf9345eb0ada5a2504737f5011b6cd992bc0ca9bd042d1b76e7732cae0ed866",
     "status": "confirmed",
     "message_id": "1578653481357676616"
+  },
+  "2026-12-05-014-a-warning-in-the-manor": {
+    "fingerprint": "9b1aacc7d70f675b507876ab4c7057f04b8efc9e905f5174e93da8057835e854",
+    "status": "confirmed",
+    "message_id": "1578661543925649438"
   }
 }
