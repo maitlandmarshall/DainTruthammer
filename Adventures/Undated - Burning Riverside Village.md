@@ -11,6 +11,7 @@ Maitland missed this session and supplied the recap on 2026-12-05. The date of p
 - One party member partly opened a roof before a ghost possessed him and made him step or jump off. A ghost later disappeared down the well.
 - The party dug beside the stone-covered well until it gave way. Four snake-like figures emerged, two winged and two wingless.
 - The rats were defeated. Someone came back out of the well opening with a bag reported full of gold and objects.
+- Kagrenac saw illusion magic through a mansion window. Down in the well was a mass of dead bodies, all warped and snake-like.
 
 ## Links
 
@@ -54,6 +55,18 @@ Maitland missed this session and supplied the recap on 2026-12-05. The date of p
    and to climb down the hole. Um Well the rats were defeated. Elizabeth were defeated. He came down in the hole and he has emerged with a bag full of gold and objects. I was pushing objects out the hole and then I've come out with a bag. And I'm showing people this bag and nodding at themo.
   ```
 
+### Mansion and Well Discoveries
+
+- [Kagrenac's observation] Kagrenac saw illusion magic through a window of the mansion. Its source, extent and what it does are [To verify]. [Kagrenac](../Codex/Characters/The%20Astral%20Elf.md)
+- [Reported] Inside the well was a mass of corpses. Every dead body seen there was warped and snake-like. The bodies' identities, number, cause of death and cause of the warping are [To verify].
+
+- **[Prompt]**
+
+  ```text
+  The mansion seems to have some lind of magic in it, the moon elf saw illusion magic in thru the window
+  Down inside of the well is all dead, a mass of corpses. Everyone who is dead is warped and snakelike
+  ```
+
 ## Character State Changes
 
 - [Resolved as reported] The affected party members recovered from the possession. Their identities and how it ended are [To verify].
@@ -62,6 +75,7 @@ Maitland missed this session and supplied the recap on 2026-12-05. The date of p
 
 ## Open Threads
 
+- Find out what the mansion illusion does and who the dead in the well were. Any connection between the mansion, the warping and the four figures is [To verify].
 - Identify the four figures at the well and confirm what became of them. Confirm the slab's condition after the collapse and where the ghost went from the well.
 - The rats were defeated. Who made the offering, what it was and whether it caused the rats to appear remain open.
 - Identify the recovered objects and gold amount, who brought up the bag and who holds it now. [Party Loot](../Character/Party%20Loot.md#recovered-from-the-village-well)
@@ -82,6 +96,10 @@ Built-in imagegen used the [earlier river illustration](./2026-10-10/riverbank-q
 ![Illustration of two winged and two wingless snake-like figures emerging after the well collapses](./Undated%20-%20Burning%20Riverside%20Village/well-collapse-four-figures.png)
 
 The four figures and two-and-two wing count are from Tom's recap. Their robes, wing shapes, colours, jewellery and the arrangement of the broken stone are illustrative.
+
+![Kagrenac at the mansion window and a view of the snake-like dead inside the well](./Undated%20-%20Burning%20Riverside%20Village/mansion-window-and-well.png)
+
+The window's distortion, masonry and the arrangement and appearance of individual bodies are illustrative. The panel uses [Kagrenac's portrait](../Codex/Characters/The%20Astral%20Elf.md) for continuity.
 
 ## Discord
 
