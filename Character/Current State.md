@@ -4,6 +4,7 @@
 
 - **Dain is inside the opening where the village well stood.** Ollyander tells him there are snake-people corpses below. Dain asks others to check, then enters. Ghosts of snake people the party killed in the previous session return and combat starts immediately. Dain's depth, current HP and spell slots, allies' positions and initiative are [To verify]. [Well encounter](../Adventures/2026-12-05.md#dain-enters-the-well)
 - **Dain is surprised** at the start of combat. Brother Taleesh is the only party member who avoids surprise. [Surprise at the well](../Adventures/2026-12-05.md#surprise-at-the-well)
+- [Table report] Kagrenac's funeral rite on the well reportedly caused the ghosts' return through the town god. Whether Dain learned this in play is [To verify]. [Funeral rite](../Adventures/2026-12-05.md#funeral-rite-at-the-well)
 - Earlier, Dain and Brother Taleesh each try to identify the red flowers next to the mansion. Both are unable to identify them. Sample collection is [To verify]. [Session](../Adventures/2026-12-05.md#red-flowers-by-the-mansion)
 - [Table reminder] Check and record priced materials before Dain casts. [Costed spell components](./Inventory.md#costed-spell-components)
 

@@ -15,6 +15,7 @@ Village the party reached by following the river south. About half of it was on 
 - **Red-flower fields.** Fields of red flowers lie next to the mansion. Dain and Brother Taleesh each tried to identify them and had no luck. Their identity, properties and whether a sample was collected are [To verify]. [Session](../../Adventures/2026-12-05.md#red-flowers-by-the-mansion)
 - **Bodies in the well.** A mass of corpses lay inside. All the dead seen there were warped and snake-like. Their identities, how they died and how they became warped remain open. [Mansion and well discoveries](../../Adventures/Undated%20-%20Burning%20Riverside%20Village.md#mansion-and-well-discoveries)
 - **Returning ghosts.** [Party] Ollyander tells Dain there are snake-people corpses inside. Dain enters and ghosts of snake people the party killed in the previous session return. Combat begins immediately. [Well encounter](../../Adventures/2026-12-05.md#dain-enters-the-well)
+- **Funeral rite.** [Table report] Kagrenac's funeral rite on the well reportedly brought back the ghosts through the town god. The god's identity and the rite's effect remain [To verify]. [Funeral rite at the well](../../Adventures/2026-12-05.md#funeral-rite-at-the-well)
 
 ## Related Entries
 
