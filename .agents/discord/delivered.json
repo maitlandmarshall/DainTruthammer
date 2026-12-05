@@ -379,5 +379,10 @@
     "fingerprint": "509babd2b59d5b9971f795ca1208eb73e9da1df176ebf5ac1ac2b48c1962df32",
     "status": "confirmed",
     "message_id": "1578585130086432778"
+  },
+  "2026-12-05-003-ghosts-below-the-well": {
+    "fingerprint": "9db27a3b42d441fa0f4d106a40e42f605be922a8f6aa6d3aeb8225ee1da5f77d",
+    "status": "confirmed",
+    "message_id": "1578603965103349921"
   }
 }
