@@ -6,6 +6,23 @@
 - Shared party inventory and payments that are not Dain's personal gear.
 - [To verify] Confirm which party member physically carries each item when it matters for weight, access, theft risk, or use in combat.
 
+## Items at Ollyander's Feet - 2026-12-05
+
+The items below are shown at Ollyander's feet. Their source, ownership and any allocation are [To verify], including whether they came from the earlier bag recovered at the well. [Session and screenshot](../Adventures/2026-12-05.md#table-evidence)
+
+| Entry | Listed items |
+| --- | --- |
+| Coinage, 471 gp equivalent | 230 gp, 2,000 sp and 4,100 cp |
+| Three gems at 10 gp each | Rhodochrosite, banded agate and eye agate |
+| Four gems at 50 gp each | Onyx, two citrines and chrysoprase |
+| Two art objects at 25 gp each | A pair of engraved bone dice and a silver ewer |
+| Mundane item | An extensive historical record. Its format and subject are clipped or unreported. |
+| Common magic items | Clockwork Amulet, Book of Instant Copying, Unbreakable Arrow, Rope Caster and Ersatz Eye |
+| Other magic items | A 2nd-level spell scroll, Dramus's Dancing Shoes and Masks of the Sacred Beasts (Lion) |
+
+- [Derived] The coinage, gems and art objects total **751 gp** at the listed values.
+- [To verify] The scroll listing visibly includes “Darkvision” and a reroll marker. Its alternate spell is cropped, and the actual spell on the scroll remains open.
+
 ## Recovered From the Village Well
 
 - [Reported] Objects were pushed out of the opening at the well, and someone emerged with **a bag full of gold and objects**. The first-person speaker showed the bag to the others and nodded. [Session catch-up](../Adventures/Undated%20-%20Burning%20Riverside%20Village.md#recovery-from-the-well-opening)
