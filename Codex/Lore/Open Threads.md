@@ -6,7 +6,7 @@
 
 ## Flying Snakes Near the Blimp
 
-- [Active] [Party] Dain and Taleesh swing beneath the ship toward a swarm of flying snakes. Kagrenac's turn disrupts the arc and the rope snaps. The pair is **100 feet** from the swarm. Their altitude, next movement, the snakes' response and any link to the [earlier flying snakes](../Characters/Flying%20Snakes%20-%202026-10-10.md) are open. [Rope snap](../../Adventures/2026-12-05.md#the-rope-snaps-under-the-blimp)
+- [Active] [Party] At the rope snap, Dain and Taleesh are **100 feet** from a swarm of flying snakes. Dain then lets go of Taleesh, catches **two flying snakes** in Web and continues in free fall. Dain's altitude, Taleesh's next move, the snakes' response and any link to the [earlier flying snakes](../Characters/Flying%20Snakes%20-%202026-10-10.md) are open. [Rope snap](../../Adventures/2026-12-05.md#the-rope-snaps-under-the-blimp) · [Web in free fall](../../Adventures/2026-12-05.md#dain-casts-web-in-free-fall)
 
 ## Burning Riverside Village
 

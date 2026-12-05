@@ -2,7 +2,8 @@
 
 ## Active Session - 2026-12-05
 
-- [Party] **Dain and Taleesh are 100 feet from a swarm of flying snakes.** Dain jumps onto Taleesh's back for a swing under the blimp. Kagrenac turns the ship around, disrupting the arc, and the rope snaps. Altitude, their next movement and any damage are [To verify]. [Rope snap](../Adventures/2026-12-05.md#the-rope-snaps-under-the-blimp)
+- [Party] **Dain is in free fall after letting go of Taleesh.** He casts **Web** and entangles **two flying snakes**. His altitude, Taleesh's next movement and any damage are [To verify]. [Web in free fall](../Adventures/2026-12-05.md#dain-casts-web-in-free-fall)
+- [Party] At the rope snap beneath the blimp, Dain and Taleesh are **100 feet from the swarm**. That distance precedes the Web cast. [Rope snap](../Adventures/2026-12-05.md#the-rope-snaps-under-the-blimp)
 - [Party] **Taleesh accepts one red flower** from Dain and promises on his honour to look after it. Ollyander holds **two** until they next see Dain's father. [Character-only] **Dain carries two** after giving one to Taleesh. [Flower samples](../Adventures/2026-12-05.md#red-flower-samples-for-dains-father) · [Taleesh's promise](../Adventures/2026-12-05.md#taleesh-accepts-the-flower)
 - [Character-only] Dain begins to doubt whether Kagrenac's priorities align with the party's. His instruction to clear the red flowers reflects his long-term aim of helping the Truthammer clan expand its territory while keeping out a drug trade that treats killing as business. [Dain's reasons](../Adventures/2026-12-05.md#dains-doubts-and-the-truthammer-goal)
 - [Party] **Brother Taleesh holds out his hand aboard the blimp.** Kagrenac wants to return to the tower, and Dain almost leaves to continue investigating the village. Taleesh asks Dain to come with them and trust him. Dain's reply and the party's next route are [To verify]. [Taleesh's invitation](../Adventures/2026-12-05.md#taleesh-holds-out-his-hand)
@@ -284,7 +285,9 @@
 
 - [Offered] **One spell slot** as security for the **13-week pledge** to Nephthys. Acceptance, slot level and any effect on availability or recovery are [To verify]. [Offerings](../Adventures/2026-12-05.md#offerings-at-the-shrine)
 
-- Latest reported cast, 2026-12-05: Dain casts **[Expeditious Retreat](../Codex/Powers/Expeditious%20Retreat.md)** at the well. Standard casting starts concentration for up to 10 minutes. Casting source, slot level, remaining spell slots and elapsed duration are [To verify]. [Retreat](../Adventures/2026-12-05.md#dain-retreats-from-the-well)
+- Latest reported cast, 2026-12-05: Dain casts **Web** while falling and entangles **two flying snakes**. The slot used and remaining slots are [To verify]. [Web in free fall](../Adventures/2026-12-05.md#dain-casts-web-in-free-fall)
+
+- Earlier cast, 2026-12-05: Dain casts **[Expeditious Retreat](../Codex/Powers/Expeditious%20Retreat.md)** at the well. Standard casting starts concentration for up to 10 minutes. Casting source, slot level and elapsed duration are [To verify]. [Retreat](../Adventures/2026-12-05.md#dain-retreats-from-the-well)
 
 - Earlier cast, 2026-10-10: Dain casts **Expeditious Retreat** and explicitly drops concentration on [Suggestion](../Codex/Powers/Suggestion.md), ending it on the smarter captive. Casting level, expenditure, elapsed duration and ending of that cast are unreported. [Session](../Adventures/2026-10-10.md)
 
@@ -317,9 +320,9 @@
 
 ## Combat Snapshot
 
-- [Party] The swing rope breaks beneath the blimp. **Dain and Taleesh are 100 feet from the flying snakes** at the latest reported position. Altitude, initiative and what happens next are [To verify]. [Rope snap](../Adventures/2026-12-05.md#the-rope-snaps-under-the-blimp)
+- [Party] **Dain is in free fall and two flying snakes are entangled in Web.** Altitude, current range, initiative, formal conditions and what happens next are [To verify]. [Web in free fall](../Adventures/2026-12-05.md#dain-casts-web-in-free-fall)
+- [Derived standard effect] **Web requires concentration.** Its anchoring and how long it stays in effect are [To verify]. [2014 Web rules](https://www.dndbeyond.com/spells/2299-web)
 - Earlier at the well, Dain casts Expeditious Retreat, disengages and runs away. He resists four possession attempts. Whether the ghosts followed is [To verify]. [Retreat](../Adventures/2026-12-05.md#dain-retreats-from-the-well)
-- [Derived standard 2014 effect] Dain starts concentrating on **Expeditious Retreat** at the well. Any later change is [To verify]. [Spell rules](https://www.dndbeyond.com/spells/2088-expeditious-retreat)
 - [Rules reference] Under standard 2014 Ghost rules, each successful save gives 24 hours of immunity to the Possession of the ghost that made that attempt. The ghosts involved in each attempt are [To verify]. [Ghost rules](https://www.dndbeyond.com/sources/dnd/basic-rules-2014/monster-stat-blocks-g#Ghost)
 
 - Dagger: `+5`, `1d4+2` piercing
