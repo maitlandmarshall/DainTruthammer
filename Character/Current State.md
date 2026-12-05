@@ -2,9 +2,9 @@
 
 ## Active Session - 2026-12-05
 
+- [Party] **Ollyander returns to the ship with an overflowing pile of wet red flowers.** Dain asks them to cut down and discard the flowers still in the fields. Any further cutting or disposal is [To verify]. [Flowers aboard](../Adventures/2026-12-05.md#wet-red-flowers-aboard)
 - [Party] **Dain is back at the ship.** The party starts moving, and he tells them about carriage tracks he saw. The ship's course and whether the party follows the tracks are [To verify]. [Carriage tracks](../Adventures/2026-12-05.md#the-shrines-reply-and-the-carriage-tracks)
 - [Character-only] Dain asks Nephthys what to do before going back into the grave. She replies, **“it was merely business”**, and the reply spooks him. Its meaning and any other witnesses are [To verify]. [Shrine reply](../Adventures/2026-12-05.md#the-shrines-reply-and-the-carriage-tracks)
-- **Dain asks Ollyander to gather all the red flowers** from the fields by the manor. Ollyander's response and any amount gathered are [To verify]. [Flower lead](../Adventures/2026-12-05.md#a-lead-on-the-red-flowers)
 - [Character-only] Dain recalls accounts of uncommon hidden villages that grew crops for drugs and suspects the red flowers could be such a crop. Their identity and actual use are [To verify]. [Flower lead](../Adventures/2026-12-05.md#a-lead-on-the-red-flowers)
 - **Dain circles outside the village walls.** He sees flames in the village and observes that it occupies a clearing in dense forest. The fire's cause and his exact position after the circuit are [To verify]. [Circuit](../Adventures/2026-12-05.md#around-the-village-walls)
 - [Character-only] Dain suspects the fire is recent and wonders whether forest cover or invisibility once hid the village. [Circuit](../Adventures/2026-12-05.md#around-the-village-walls)
@@ -20,7 +20,7 @@
 - At the well, Brother Taleesh pulls Dain clear and moves him away from the ghost lizard. Dain passes the Horrifying Visage save. Taleesh critically fails and ages **40 years**. Dain's current HP, spell slots and initiative are [To verify]. [Rescue at the well](../Adventures/2026-12-05.md#taleesh-pulls-dain-clear)
 - Earlier, Dain entered the well after Ollyander reported snake-people corpses below. The ghosts return as he enters and combat begins immediately. Brother Taleesh is the only party member who avoids surprise. [Well encounter](../Adventures/2026-12-05.md#dain-enters-the-well)
 - [Table report] Kagrenac's funeral rite on the well reportedly caused the ghosts' return through the town god. Whether Dain learned this in play is [To verify]. [Funeral rite](../Adventures/2026-12-05.md#funeral-rite-at-the-well)
-- Earlier, Dain and Brother Taleesh each try to identify the red flowers next to the mansion. Both are unable to identify them. Sample collection is [To verify]. [Session](../Adventures/2026-12-05.md#red-flowers-by-the-mansion)
+- Earlier, Dain and Brother Taleesh each try to identify the red flowers next to the mansion. Both are unable to identify them. [Session](../Adventures/2026-12-05.md#red-flowers-by-the-mansion)
 - [Table reminder] Check and record priced materials before Dain casts. [Costed spell components](./Inventory.md#costed-spell-components)
 
 ## Latest Party Report
