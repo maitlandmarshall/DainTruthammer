@@ -429,5 +429,10 @@
     "fingerprint": "2f31ded90b32f7a4e6cc1752dd77ebc6c0120c43bed97919003b61619ed1c3a5",
     "status": "confirmed",
     "message_id": "1578651340471533630"
+  },
+  "2026-12-05-013-back-at-the-balloon": {
+    "fingerprint": "7cf9345eb0ada5a2504737f5011b6cd992bc0ca9bd042d1b76e7732cae0ed866",
+    "status": "confirmed",
+    "message_id": "1578653481357676616"
   }
 }
