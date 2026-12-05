@@ -21,7 +21,7 @@ The items below are shown at Ollyander's feet. Their source, ownership and any a
 | Other magic items | A 2nd-level spell scroll, Dramus's Dancing Shoes and Masks of the Sacred Beasts (Lion) |
 
 - [Derived] The coinage, gems and art objects total **751 gp** at the listed values.
-- [To verify] The scroll listing visibly includes “Darkvision” and a reroll marker. Its alternate spell is cropped, and the actual spell on the scroll remains open.
+- The scroll listing shows **Darkvision** as the generated spell. The cropped link opens a list of 2nd-level spells. Tom's final choice is [To verify]. [Loot generator source](https://github.com/5etools-mirror-3/5etools-src/blob/main/js/lootgen/lootgen-magicitem.js#L14-L45)
 
 ## Recovered From the Village Well
 
