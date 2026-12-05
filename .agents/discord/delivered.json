@@ -419,5 +419,10 @@
     "fingerprint": "1aba621f24d9ffb162fe6853ba5bbf94ca9d2703e42cf5566413cde791fca4ee",
     "status": "confirmed",
     "message_id": "1578647551110807632"
+  },
+  "2026-12-05-011-offerings-at-the-shrine": {
+    "fingerprint": "b0efe959237ca945c0025779b2e9f333634641dbbe95d75dc226381a4741b46f",
+    "status": "confirmed",
+    "message_id": "1578648072857329707"
   }
 }
