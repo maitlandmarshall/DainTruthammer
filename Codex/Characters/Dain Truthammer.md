@@ -311,6 +311,7 @@ A dwarf wizard with the bearing of an honest magistrate and the soul of a deligh
 - [Character-only] Develop the failed-moral-lesson rat spell seed without treating the mechanics as canon before user/DM approval.
 
 ## Long-Term Ambitions
+- [Character-only] Help the Truthammer clan expand its territory and keep out a drug trade in which killing is dismissed as “it’s only business”. Dain gives this as his reason for instructing Ollyander to clear the village fields. The territory he intends to pursue and how the plan fits his father's earlier instruction about claiming land in his name are [To verify]. [Village decision](../../Adventures/2026-12-05.md#dains-doubts-and-the-truthammer-goal) · [Earlier instruction](../../Adventures/2026-07-11.md#imported-session-summary-continuation)
 - [Character-only] Develop a personal body of magic so peculiar and apparently useless that it becomes unmatched in the realm.
 - [Character-only] Prove that strange edge-case spells can hold wonder, elegance, and real value even when no one else sees the point.
 

@@ -2,6 +2,7 @@
 
 ## Active Session - 2026-12-05
 
+- [Character-only] Dain begins to doubt whether Kagrenac's priorities align with the party's. His instruction to clear the red flowers reflects his long-term aim of helping the Truthammer clan expand its territory while keeping out a drug trade that treats killing as business. [Dain's reasons](../Adventures/2026-12-05.md#dains-doubts-and-the-truthammer-goal)
 - [Party] **Brother Taleesh holds out his hand aboard the blimp.** Kagrenac wants to return to the tower, and Dain almost leaves to continue investigating the village. Taleesh asks Dain to come with them and trust him. Dain's reply and the party's next route are [To verify]. [Taleesh's invitation](../Adventures/2026-12-05.md#taleesh-holds-out-his-hand)
 - [Party] **Ollyander returns to the ship with an overflowing pile of wet red flowers.** Dain asks them to cut down and discard the flowers still in the fields. Any further cutting or disposal is [To verify]. [Flowers aboard](../Adventures/2026-12-05.md#wet-red-flowers-aboard)
 - [Party] **Dain is back at the ship.** The party starts moving, and he tells them about carriage tracks he saw. The ship's course and whether the party follows the tracks are [To verify]. [Carriage tracks](../Adventures/2026-12-05.md#the-shrines-reply-and-the-carriage-tracks)
@@ -331,6 +332,7 @@
 - [Character-only] Spend every personal gold piece in kindness or goodwill rather than hoarding it; seek out gnomes to receive `Glittergold's Share` whenever practical, without limiting generosity to gnomes alone.
 - [Character-only] Make the life purchased by his friend's century-old sacrifice produce enough good to feel worthy of survival, even though Dain does not believe the debt can truly be repaid and has not forgiven himself for leaving the tunnels alive.
 - [Character-only] Reclaim the honor of the Truthammer name after the clan rejected him: make `Truthammer` synonymous with kindness and goodwill wherever he travels, without abandoning the Glittergold faith that contributed to his exile.
+- [Character-only] Help the Truthammer clan expand its territory and keep out a drug trade that excuses killing as “it’s only business”. Dain's father previously forbade him to claim land in his name. The intended territory and clan backing are [To verify]. [Current ambition](../Adventures/2026-12-05.md#dains-doubts-and-the-truthammer-goal) · [Earlier instruction](../Adventures/2026-07-11.md#imported-session-summary-continuation)
 - [Character-only] Solve problems with deception, illusion, or obscure magical tricks before brute force.
 - [Character-only] Seek out bizarre, impractical, and "useless" spells because even silly magic may hide real wonder.
 - [Character-only] Slowly develop the most unique and gloriously useless spells known to the realm.
