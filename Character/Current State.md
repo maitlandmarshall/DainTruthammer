@@ -28,7 +28,7 @@
 - Earlier, Dain and Brother Taleesh each try to identify the red flowers next to the mansion. Both are unable to identify them. [Session](../Adventures/2026-12-05.md#red-flowers-by-the-mansion)
 - [Table reminder] Check and record priced materials before Dain casts. [Costed spell components](./Inventory.md#costed-spell-components)
 
-## Latest Party Report
+## Earlier Village Recap
 
 - [Table-side] **Kagrenac saw illusion magic through the mansion window. Inside the well was a mass of dead bodies, all warped and snake-like.** The illusion's purpose and the cause of the warping are [To verify], along with Dain's awareness of these discoveries. [Village discoveries](../Adventures/Undated%20-%20Burning%20Riverside%20Village.md#mansion-and-well-discoveries)
 - [Table-side] At the well in the unnamed riverside village, **the rats were defeated and someone came out of the opening with a bag of gold and objects**. Who carried it and where Dain was are open. [Recovery](../Adventures/Undated%20-%20Burning%20Riverside%20Village.md#recovery-from-the-well-opening)
