@@ -1,181 +1,29 @@
 ---
 name: campaign-markdown
-description: Edit this campaign repository's Markdown files with strong internal linking, Codex cross-references, knowledge tags, clean relative paths, table roster markings, and Markdown image verification. Use when creating or updating Codex, Character, Adventure, Lore, Event, Item, Place, Faction, Power, or Rules markdown.
+description: Maintain Truthammer Codex and Character records, link campaign Markdown, and stage or promote brainstorms with the correct knowledge tags and table roles.
 ---
 
 # Campaign Markdown
 
-## Overview
+## Codex and Character pages
 
-Make every campaign Markdown file navigable, evidence-aware, and easy to use at the table. Prefer explicit links over plain names in stable prose.
+- Put enduring facts on the relevant Codex shelf, such as Characters, Places, Items, Factions, Powers, Lore, Events or Rules. Create or expand an entry when a subject recurs, a discovery materially changes it, or a fact or visual would otherwise be hard to find.
+- For a substantive Codex entry, put a canonical reference image near the top by default. To create or update it, use built-in `imagegen` with the [Campaign Visual Style Guide](../../../Codex/Images/Campaign%20Visual%20Style%20Guide.md) and established visual references. Save the selected image beside its entry when practical and verify the embed. Honour text-only requests and record any agreed deferral or render blocker on the entry.
+- Use a one-line summary and short sections for status, what Dain or the party knows, uncertainties, dated events and related entries. Include only sections useful for the subject.
+- Give recurring character pages a `## Table Role`. Use **Player Character** with player and known aliases, **DM-controlled / NPC**, or **Unknown / To verify**. Keep the [Table Roster](../../../Codex/Lore/Table%20Roster.md) and character pages in sync when control changes.
+- For changes to stats, resources, inventory, spells, relationships, chronology or ongoing hooks, use the [state and threads guide](references/state-and-threads.md).
 
-When referencing a Codex item, character, place, faction, event, power, rule, lore page, table roster, or open thread, hyperlink to it whenever the target page exists.
+## Knowledge tags
 
-## Link Rules
+- Use `[Party]`, `[Character-only]`, `[NPC-only]` and `[DM-private]` to say who knows a fact. DM prep stays out of player-facing prose unless established in play.
+- Use `[Inferred]` for a deduction, `[Rumor]` for an unverified in-world claim, `[To verify]` for an unresolved detail, and `[Retcon]` for a later correction. Keep uncertainty markers until evidence resolves them.
 
-1. Use normal Markdown links with relative paths.
-2. URL-encode spaces as `%20` inside link targets.
-3. Link the first meaningful mention in a section; repeated mentions can remain plain if the section is short.
-4. In stable Codex and Character pages, always link related entries under `## Related Entries`.
-5. In adventure logs, link stable references in `Links`, `Starting State`, `Open Threads`, `Images`, summaries, and cleanup sections. During rapid `Live Notes`, links are useful but speed can win temporarily.
-6. If a page should exist but does not, either create a concise placeholder page or mark the reference `[To verify]` rather than inventing details.
+## Brainstorm staging and promotion
 
-Examples:
+Follow the [Brainstorm guide](../../../Codex/Brainstorm/README.md) for idea-stage pages, their proposed canon shelf, and promotion. Use `Codex/Brainstorm/` for speculative mechanics, lore and backstory. Link an approval question from [Open Threads](../../../Codex/Lore/Open%20Threads.md) when it needs follow-up. Promote only the explicitly approved material, then update affected records, check links and images, and save the scoped archive snapshot. Keep any unapproved material in Brainstorm. Concept art can be made on request, with its status clearly marked.
 
-- `[Dain Truthammer](../Characters/Dain%20Truthammer.md)`
-- `[Kagrenac](../Characters/The%20Astral%20Elf.md)`
-- `[Brother Taleesh](../Characters/Brother%20Taleesh.md)`
-- `[Hammerton Harry Drizddon](../Characters/Hammerton%20Harry%20Drizddon.md)`
-- `[Agland's Sealed Letter](../Items/Aglands%20Sealed%20Letter.md)`
-- `[Truthammer's Leaky Tent](../Powers/Truthammer%20Leaky%20Tent.md)`
-- `[Table Roster](../Lore/Table%20Roster.md)`
-- `[Open Threads](../Lore/Open%20Threads.md)`
+## Links and verification
 
-## Common Relative Paths
-
-From `Codex/Characters/Foo.md`:
-
-- `../Items/Item%20Name.md`
-- `../Places/Place%20Name.md`
-- `../Lore/Open%20Threads.md`
-- `../../Character/Relationships.md`
-- `../../Adventures/YYYY-MM-DD.md`
-
-From `Adventures/YYYY-MM-DD.md`:
-
-- `../Codex/Characters/Name.md`
-- `../Codex/Items/Item%20Name.md`
-- `../Codex/Lore/Open%20Threads.md`
-- `../Character/Current%20State.md`
-
-From `Character/Relationships.md`:
-
-- `../Codex/Characters/Name.md`
-- `../Codex/Lore/Table%20Roster.md`
-
-From `Codex/Brainstorm/Lore/Foo.md`:
-
-- `../../Lore/Canon%20Lore%20Page.md`
-- `../../Characters/Name.md`
-- `../../Powers/Canon%20Power.md`
-- `../Powers/Brainstorm%20Power.md`
-- `./Sibling%20Brainstorm%20Page.md`
-- `../../Lore/Open%20Threads.md`
-
-From `Codex/Brainstorm/Powers/Foo.md`:
-
-- `../../Powers/Canon%20Power.md`
-- `../../Lore/Canon%20Lore%20Page.md`
-- `../../Characters/Name.md`
-- `../Lore/Brainstorm%20Lore.md`
-- `../../Lore/Open%20Threads.md`
-
-## Codex Page Standards
-
-Use concise, scannable sections:
-
-```md
-# Name
-
-![Reference image](./Name_ref.png)
-
-## One-Line Summary
-...
-
-## Table Role
-- Role: Player Character / DM-controlled / NPC / Unknown.
-- Player: ...
-- DM: ...
-
-## Status
-- [Confirmed] ...
-- [To verify] ...
-
-## What Dain Knows
-- ...
-
-## What The Party Knows
-- ...
-
-## What Is Uncertain
-- ...
-
-## Description
-- ...
-
-## Notable Events
-- YYYY-MM-DD: ... [Session YYYY-MM-DD](../../Adventures/YYYY-MM-DD.md)
-
-## Related Entries
-- ...
-```
-
-Use `## Table Role` for character pages. Player characters must explicitly name the player and known aliases. DM-controlled people should say `DM-controlled / NPC`.
-
-## Brainstorm Staging Pages
-
-Use `Codex/Brainstorm/` for speculative ideas, mechanical drafts, backstory variants, cosmology proposals, and non-canon design packets.
-
-Do not place idea-stage pages directly in canonical shelves like `Codex/Lore/`, `Codex/Powers/`, `Codex/Items/`, `Codex/Characters/`, `Codex/Places/`, `Codex/Factions/`, `Codex/Events/`, or `Codex/Rules/`.
-
-Every brainstorm page should include:
-
-```md
-## Status
-- [DM-private] [To verify] Idea-stage only...
-- [To verify] Not canon unless approved...
-
-## Brainstorm Routing
-- Current shelf: [Brainstorm](../README.md)
-- Proposed canon shelf if approved: `Codex/Lore/Name.md`
-- Promotion requirement: explicit user/DM approval...
-```
-
-Promotion workflow:
-
-1. Get explicit user and/or DM approval for what becomes true.
-2. Decide knowledge boundaries with the normal tags.
-3. Move or split approved material into the proper canonical shelf.
-4. Rewrite status sections so approved facts become confirmed and unresolved ideas stay marked.
-5. Update affected canonical pages and state files.
-6. Generate or embed canonical images only after approval, unless the user explicitly asks for concept art.
-7. Reconcile `Codex/Lore/Open Threads.md`.
-8. Commit the promoted packet once links, state changes, and images are clean.
-
-## Knowledge Tags
-
-Use inline tags where they protect canon boundaries:
-
-- `[Party]`: known by the party in-world.
-- `[Character-only]`: known only by Dain or the tracked character.
-- `[NPC-only]`: known by an NPC or outside party.
-- `[DM-private]`: prep/table information not known in-world.
-- `[Inferred]`: reasoned but not explicit.
-- `[Rumor]`: uncertain in-world claim.
-- `[To verify]`: unresolved detail.
-- `[Retcon]`: later correction to an earlier assumption.
-
-Do not remove uncertainty markers without evidence.
-
-## Images
-
-- Use relative Markdown image links.
-- Codex references usually live beside the page: `![Name portrait](./Name_portrait.png)`.
-- Adventure/session images live under `Adventures/YYYY-MM-DD/`.
-- If an image is referenced, verify the path exists before finishing.
-
-Verification:
-
-```bash
-python3 .agents/skills/openai-image-gen/scripts/verify_markdown_images.py path/to/file.md
-```
-
-## Editing Discipline
-
-- Keep edits localized.
-- Preserve chronology in adventure logs.
-- Prefer bullets over dense prose for in-play reference.
-- Do not invent connective facts to make links feel tidy.
-- When a Codex page gets a new fact from a session, link back to the session.
-- When a session references a stable Codex entry during cleanup, link to the Codex page.
-- Maintain `Codex/Lore/Table Roster.md` for player mappings and keep character `## Table Role` sections consistent with it.
+- Use relative Markdown links with spaces encoded as `%20`. Link the first meaningful mention in a stable section and cross-link related files. From `Adventures/YYYY-MM-DD.md`, for example, link Dain with `[Dain Truthammer](../Codex/Characters/Dain%20Truthammer.md)`.
+- Link dated Codex discoveries back to their sessions and link the session's stable sections back to Codex. Plain names are fine during fast live capture. During cleanup, add useful links.
+- Verify the local targets of changed links. From the repository root, check image embeds with `python3 -B .agents/skills/campaign-markdown/scripts/verify_markdown_images.py`, passing the changed Markdown paths. If a target is missing, resolve the path, create a sourced stub where appropriate, or mark the reference `[To verify]`.

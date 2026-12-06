@@ -4,14 +4,14 @@ Maitland authorised adventure-log captions and generated campaign images to be p
 
 ## Current route: the verified webhook
 
-Maitland supplied a webhook on 2026-10-03 and requested that it be remembered outside the repository. It is saved in Windows Credential Manager for the current Windows user. The live verification authenticated successfully and matched the authorised server and **#when-dnd** parent channel. Do not copy the credential into repository files, memory notes or logs, or print it.
+Maitland supplied a webhook on 2026-10-03 and requested that it be remembered outside the repository. It is saved in Windows Credential Manager on the workstation where it was set up. The live verification authenticated successfully and matched the authorised server and **#when-dnd** parent channel. Do not copy the credential into repository files, memory notes or logs, or print it.
 
 1. Finish each event and its scene images, then write a concise party-facing caption in a new `.agents/discord/outbox/<date>-<sequence>-<scene>.json` entry.
-2. Commit the caption, event and images together. The configured local post-commit hook sends pending committed entries to **THe** automatically.
+2. Commit the caption, event and images together. When the post-commit hook and webhook are configured, the hook sends pending committed entries to **THe** automatically.
 3. Confirm the publisher reports a successful send and readback. It checks the exact caption, thread, webhook, attachment filenames and sizes.
 4. Run `python -B .agents/discord/publish.py archive-receipts`, then commit `.agents/discord/delivered.json` with the session's delivery note. Delivery history prevents earlier desktop posts or webhook posts from being replayed.
 
-Posting runs when this checkout creates a commit. It does not watch arbitrary file edits or require the Discord desktop app to remain open. The hook configuration is local to this checkout; the saved credential remains available across sessions and checkouts for the same Windows user on this computer.
+The hook runs on commits, with no dependency on the desktop app. Check the effective hook path with `git config --get core.hooksPath` in the active worktree. The saved credential is available across sessions and checkouts under the same Windows account on the original workstation. If webhook delivery is unavailable, use the documented fallback where available and report any delivery still pending.
 
 ## Credential storage
 
